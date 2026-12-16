@@ -3,13 +3,12 @@ import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import ProductCard from '../components/ProductCard.astro';
 import Faq from '../components/Faq.astro';
-import { contenido, foto, textoWhats } from '../lib/contenido';
+import { contenido, foto } from '../lib/contenido';
 import { productosParaCliente } from '../lib/cliente';
 
 const { ajustes, inicio, categorias, destacados } = await contenido();
 const banner = foto(inicio.heroImagen);
 const logo = foto(ajustes.logo);
-const wa = textoWhats(ajustes.whatsapp, 'Hola Hamster House 🐹, quisiera hacer una consulta.');
 const productosJson = await productosParaCliente(destacados, categorias);
 const emoji = Object.fromEntries(categorias.map((c) => [c.id, c.emoji]));
 const origen = Astro.site!.href;
@@ -34,7 +33,6 @@ const jsonld = [
         <p>{inicio.heroTexto}</p>
         <div class="cta">
           <a class="btn" href="#categorias">{inicio.botonPrincipal}</a>
-          <a class="btn wa" href={wa} target="_blank" rel="noopener">💬 {inicio.botonSecundario}</a>
         </div>
       </div>
     </div>
@@ -82,11 +80,5 @@ const jsonld = [
     </section>
 
     <Faq titulo={inicio.preguntasTitulo} items={inicio.preguntas} />
-
-    <section class="sec ctab">
-      <h2>{inicio.ctaTitulo}</h2>
-      <p>{inicio.ctaTexto}</p>
-      <a class="btn wa" href={wa} target="_blank" rel="noopener">💬 {inicio.botonSecundario}</a>
-    </section>
   </div>
 </Base>

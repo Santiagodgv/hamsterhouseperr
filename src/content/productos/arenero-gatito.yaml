@@ -1,0 +1,11 @@
+nombre: Arenero Gatito
+categoria: bano
+orden: 47
+imagen: /src/assets/img/productos/bano-07.webp
+descripcion: 'Arenero con orejitas de gatito para el baño: pequeño y con mucho carácter.'
+presentaciones:
+- medida: ''
+  precio: 22.0
+detalle: Ideal para baño (necesidades)
+agotado: true
+destacado: false

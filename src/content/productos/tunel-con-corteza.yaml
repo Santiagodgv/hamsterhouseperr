@@ -1,0 +1,11 @@
+nombre: Túnel con corteza
+categoria: juguetes
+orden: 172
+imagen: /src/assets/img/productos/juguetes-17.webp
+descripcion: 'Túnel con corteza: la naturaleza como pasadizo.'
+presentaciones:
+- medida: ''
+  precio: 20.0
+detalle: Agotado · Hámster, jerbo y ratón
+agotado: true
+destacado: false

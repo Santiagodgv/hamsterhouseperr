@@ -1,0 +1,11 @@
+nombre: Puente de madera
+categoria: juguetes
+orden: 174
+imagen: /src/assets/img/productos/juguetes-19.webp
+descripcion: 'Puente de madera: una pasarela rústica.'
+presentaciones:
+- medida: ''
+  precio: 12.0
+detalle: Agotado · Hámster, jerbo y ratón
+agotado: true
+destacado: false

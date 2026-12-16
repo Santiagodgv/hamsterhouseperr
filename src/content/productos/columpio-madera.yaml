@@ -1,0 +1,11 @@
+nombre: Columpio madera
+categoria: juguetes
+orden: 160
+imagen: /src/assets/img/productos/juguetes-05.webp
+descripcion: 'Columpio de madera: hamacarse con estilo natural.'
+presentaciones:
+- medida: ''
+  precio: 12.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

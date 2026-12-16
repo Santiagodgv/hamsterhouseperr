@@ -1,0 +1,11 @@
+nombre: Comedero flor
+categoria: bebederos
+orden: 35
+imagen: /src/assets/img/productos/bebederos-17.webp
+descripcion: 'Comedero de cerámica en forma de flor, en varios colores: un jardincito a la hora de comer.'
+presentaciones:
+- medida: ''
+  precio: 15.0
+detalle: 'Material: cerámica. Varios colores'
+agotado: false
+destacado: false

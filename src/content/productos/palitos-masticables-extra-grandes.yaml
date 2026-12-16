@@ -1,0 +1,11 @@
+nombre: Palitos masticables extra grandes
+categoria: juguetes
+orden: 185
+imagen: /src/assets/img/productos/juguetes-30.webp
+descripcion: 'Palitos extra grandes, 100 % naturales de manzano: para roer a gusto.'
+presentaciones:
+- medida: 5 unidades
+  precio: 10.0
+detalle: 10 unidades S/ 20 · 100% naturales de manzano
+agotado: false
+destacado: false

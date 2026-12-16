@@ -1,0 +1,11 @@
+nombre: Corazón cerámico
+categoria: bebederos
+orden: 28
+imagen: /src/assets/img/productos/bebederos-10.webp
+descripcion: 'Cuenquito en forma de corazón: ternura en miniatura.'
+presentaciones:
+- medida: ''
+  precio: 6.0
+detalle: 'Material: plástico'
+agotado: false
+destacado: false

@@ -1,0 +1,12 @@
+nombre: Piedra volcánica
+categoria: sustratos
+orden: 69
+imagen: /src/assets/img/productos/sustratos-06.webp
+descripcion: 'Piedra volcánica: un toque rocoso y decorativo para el suelo.'
+presentaciones:
+- medida: 250 g
+  precio: 10.0
+- medida: 400 g
+  precio: 15.0
+agotado: false
+destacado: false

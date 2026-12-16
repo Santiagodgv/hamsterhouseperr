@@ -1,0 +1,11 @@
+nombre: Platito Premium
+categoria: bebederos
+orden: 26
+imagen: /src/assets/img/productos/bebederos-08.webp
+descripcion: 'Platito de cerámica de líneas simples: firme, limpio y elegante.'
+presentaciones:
+- medida: ''
+  precio: 5.0
+detalle: 'Material: cerámica'
+agotado: false
+destacado: false

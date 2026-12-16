@@ -1,0 +1,16 @@
+---
+const { titulo, items = [] } = Astro.props as { titulo?: string; items?: { pregunta: string; respuesta: string }[] };
+---
+{items.length > 0 && (
+  <section class="sec">
+    {titulo && <h2>{titulo}</h2>}
+    <div class="faq">
+      {items.map((f) => (
+        <details>
+          <summary>{f.pregunta}</summary>
+          <p>{f.respuesta}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+)}

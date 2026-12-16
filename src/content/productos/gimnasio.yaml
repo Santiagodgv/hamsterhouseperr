@@ -1,0 +1,11 @@
+nombre: Gimnasio
+categoria: casitas
+orden: 138
+imagen: /src/assets/img/productos/casitas-34.webp
+descripcion: 'Gimnasio: un espacio para trepar, jugar y gastar energía.'
+presentaciones:
+- medida: ''
+  precio: 40.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

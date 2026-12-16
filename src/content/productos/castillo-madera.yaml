@@ -1,0 +1,11 @@
+nombre: Castillo Madera
+categoria: casitas
+orden: 137
+imagen: /src/assets/img/productos/casitas-33.webp
+descripcion: 'Castillo de madera: una fortaleza para tu pequeño rey.'
+presentaciones:
+- medida: ''
+  precio: 33.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

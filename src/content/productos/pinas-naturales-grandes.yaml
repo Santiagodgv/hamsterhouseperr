@@ -1,0 +1,12 @@
+nombre: Piñas naturales grandes
+categoria: juguetes
+orden: 184
+imagen: /src/assets/img/productos/juguetes-29.webp
+descripcion: 'Piñas naturales grandes: decoran el hábitat y se pueden roer.'
+presentaciones:
+- medida: 1 piña
+  precio: 3.0
+- medida: 3 piñas
+  precio: 8.0
+agotado: false
+destacado: false

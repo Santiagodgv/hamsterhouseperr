@@ -1,0 +1,21 @@
+---
+import { Image } from 'astro:assets';
+import { dinero, precioDesde, type Producto } from '../lib/contenido';
+const { p, emoji = '🐾', prioridad = false } = Astro.props as { p: Producto; emoji?: string; prioridad?: boolean };
+const { min, varias } = precioDesde(p);
+---
+<article class:list={['card', { so: p.agotado }]} data-id={p.id}>
+  <div class="ph">
+    {p.imagen
+      ? <Image src={p.imagen} alt={p.nombre} width={380} height={380} loading={prioridad ? 'eager' : 'lazy'} decoding="async" />
+      : <span class="emo" aria-hidden="true">{emoji}</span>}
+    <span class="badge" hidden></span>
+  </div>
+  <h3><button type="button" class="open" data-open={p.id}>{p.nombre}</button></h3>
+  <div class="row">
+    <div class="pr">{varias ? 'Desde ' : ''}{dinero(min)}</div>
+    {p.agotado
+      ? <span class="tag">Agotado</span>
+      : <button type="button" class="add" data-add={p.id} aria-label={`Agregar ${p.nombre} al pedido`}>+</button>}
+  </div>
+</article>

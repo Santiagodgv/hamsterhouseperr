@@ -1,0 +1,11 @@
+nombre: Henera
+categoria: transporte
+orden: 197
+imagen: /src/assets/img/productos/transporte-06.webp
+descripcion: 'Henera: heno siempre a la mano y el hábitat ordenado.'
+presentaciones:
+- medida: ''
+  precio: 30.0
+detalle: Conejos y cobayas
+agotado: false
+destacado: false

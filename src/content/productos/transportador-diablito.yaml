@@ -1,0 +1,11 @@
+nombre: Transportador diablito
+categoria: transporte
+orden: 193
+imagen: /src/assets/img/productos/transporte-02.webp
+descripcion: 'Transportador diablito: cuernitos y mucha personalidad para ir al veterinario.'
+presentaciones:
+- medida: ''
+  precio: 45.0
+detalle: Hámster, jerbo, rata y ratón
+agotado: false
+destacado: false

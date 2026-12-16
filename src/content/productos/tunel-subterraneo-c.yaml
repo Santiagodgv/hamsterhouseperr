@@ -1,0 +1,11 @@
+nombre: Túnel subterráneo “C”
+categoria: juguetes
+orden: 188
+imagen: /src/assets/img/productos/juguetes-33.webp
+descripcion: 'Túnel para sumergir en el sustrato: un laberinto bajo tierra.'
+presentaciones:
+- medida: ''
+  precio: 25.0
+detalle: Ideal para sumergir en el sustrato
+agotado: false
+destacado: false

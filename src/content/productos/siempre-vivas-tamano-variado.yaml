@@ -1,0 +1,11 @@
+nombre: Siempre vivas · tamaño variado
+categoria: flores
+orden: 102
+imagen: /src/assets/img/productos/flores-27.webp
+descripcion: 'Siempre vivas de tamaños variados: pompones de colores para combinar.'
+presentaciones:
+- medida: 10 unidades
+  precio: 7.0
+detalle: 15 unidades S/ 10 · Agotado
+agotado: true
+destacado: false

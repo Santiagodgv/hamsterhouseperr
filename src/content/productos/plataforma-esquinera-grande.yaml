@@ -1,0 +1,11 @@
+nombre: Plataforma esquinera grande
+categoria: plataformas
+orden: 148
+imagen: /src/assets/img/productos/plataformas-07.webp
+descripcion: 'Esquinera grande: más superficie para explorar el rincón.'
+presentaciones:
+- medida: ''
+  precio: 28.0
+detalle: 21 x 21 cm · Altura 13 cm
+agotado: true
+destacado: false

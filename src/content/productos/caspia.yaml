@@ -1,0 +1,12 @@
+nombre: Caspia
+categoria: flores
+orden: 81
+imagen: /src/assets/img/productos/flores-06.webp
+descripcion: 'Caspia: ramilletes de florecitas suaves y vaporosas.'
+presentaciones:
+- medida: mediano
+  precio: 4.5
+- medida: Grande
+  precio: 7.5
+agotado: false
+destacado: false

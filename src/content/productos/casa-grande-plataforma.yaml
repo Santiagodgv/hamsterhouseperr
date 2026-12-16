@@ -1,0 +1,11 @@
+nombre: Casa Grande Plataforma
+categoria: casitas
+orden: 134
+imagen: /src/assets/img/productos/casitas-30.webp
+descripcion: 'Casa grande con plataforma: terraza arriba y refugio abajo.'
+presentaciones:
+- medida: ''
+  precio: 38.0
+detalle: 27 x 15 x 10 cm · Hámster, jerbo y ratón · Sin stock
+agotado: true
+destacado: false

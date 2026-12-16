@@ -1,0 +1,11 @@
+nombre: Transportador
+categoria: transporte
+orden: 192
+imagen: /src/assets/img/productos/transporte-01.webp
+descripcion: 'Transportador en celeste, rosado, verde y marrón: para viajar con estilo.'
+presentaciones:
+- medida: ''
+  precio: 33.0
+detalle: 'Hámster, jerbo y rata · Colores: celeste, rosado, verde y marrón'
+agotado: false
+destacado: false

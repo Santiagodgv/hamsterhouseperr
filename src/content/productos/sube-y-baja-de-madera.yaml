@@ -1,0 +1,11 @@
+nombre: Sube y baja de madera
+categoria: juguetes
+orden: 177
+imagen: /src/assets/img/productos/juguetes-22.webp
+descripcion: 'Subibaja de madera: un clásico de parque en miniatura.'
+presentaciones:
+- medida: ''
+  precio: 12.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

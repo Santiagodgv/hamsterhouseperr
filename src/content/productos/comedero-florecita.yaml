@@ -1,0 +1,11 @@
+nombre: Comedero florecita
+categoria: bebederos
+orden: 38
+imagen: /src/assets/img/productos/bebederos-20.webp
+descripcion: 'Comedero de plástico con forma de florecita: liviano y en varios colores.'
+presentaciones:
+- medida: ''
+  precio: 4.0
+detalle: 'Material: plástico. Varios colores'
+agotado: false
+destacado: false

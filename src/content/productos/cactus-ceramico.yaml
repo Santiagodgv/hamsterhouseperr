@@ -1,0 +1,11 @@
+nombre: Cactus cerámico
+categoria: casitas
+orden: 110
+imagen: /src/assets/img/productos/casitas-06.webp
+descripcion: 'Casita de cerámica en forma de cactus: un toque desértico y fresco.'
+presentaciones:
+- medida: ''
+  precio: 50.0
+detalle: Sirio, ruso, ratón y rata
+agotado: false
+destacado: false

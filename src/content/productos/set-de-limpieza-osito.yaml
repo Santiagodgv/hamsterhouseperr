@@ -1,0 +1,11 @@
+nombre: Set de limpieza osito
+categoria: transporte
+orden: 196
+imagen: /src/assets/img/productos/transporte-05.webp
+descripcion: 'Set de limpieza osito: limpiar con ternura.'
+presentaciones:
+- medida: ''
+  precio: 15.0
+detalle: Para limpiar el hábitat
+agotado: true
+destacado: false

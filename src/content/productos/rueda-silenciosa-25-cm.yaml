@@ -1,0 +1,11 @@
+nombre: Rueda silenciosa 25 cm
+categoria: ruedas
+orden: 59
+imagen: /src/assets/img/productos/ruedas-02.webp
+descripcion: 'Rueda silenciosa de 25 cm: espacio para correr sin interrumpir tu descanso.'
+presentaciones:
+- medida: ''
+  precio: 80.0
+detalle: Rusos, sirios, jerbos y erizos pequeños
+agotado: false
+destacado: false

@@ -1,0 +1,11 @@
+nombre: Arenero Quesito
+categoria: bano
+orden: 45
+imagen: /src/assets/img/productos/bano-05.webp
+descripcion: 'Arenero quesito: un diseño juguetón para ducha o caja de forrajeo.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: Ideal para ducha / caja de forrajeo
+agotado: false
+destacado: false

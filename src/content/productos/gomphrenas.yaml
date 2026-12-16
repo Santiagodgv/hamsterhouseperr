@@ -1,0 +1,11 @@
+nombre: Gomphrenas
+categoria: flores
+orden: 90
+imagen: /src/assets/img/productos/flores-15.webp
+descripcion: 'Gomphrena: pompones redondos de color vivo.'
+presentaciones:
+- medida: mediano
+  precio: 5.0
+detalle: Grande S/ 8 · Agotado
+agotado: true
+destacado: false

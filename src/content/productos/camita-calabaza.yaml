@@ -1,0 +1,11 @@
+nombre: Camita calabaza
+categoria: casitas
+orden: 116
+imagen: /src/assets/img/productos/casitas-12.webp
+descripcion: 'Camita de calabaza: un otoño acogedor.'
+presentaciones:
+- medida: ''
+  precio: 30.0
+detalle: Sirios pequeños, rusos y ratones
+agotado: true
+destacado: false

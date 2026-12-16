@@ -1,0 +1,11 @@
+nombre: Cabaña flor
+categoria: casitas
+orden: 112
+imagen: /src/assets/img/productos/casitas-08.webp
+descripcion: 'Cabaña con motivo de flor: un refugio de cuento de hadas.'
+presentaciones:
+- medida: ''
+  precio: 45.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: true

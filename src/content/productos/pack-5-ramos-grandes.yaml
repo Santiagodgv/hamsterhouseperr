@@ -1,0 +1,12 @@
+nombre: Pack 5 ramos grandes
+categoria: flores
+orden: 99
+imagen: /src/assets/img/productos/flores-24.webp
+descripcion: 'Arma tu jardín: 5 ramos grandes para decorar con volumen.'
+presentaciones:
+- medida: ''
+  precio: 33.0
+- medida: Pack 10 grandes
+  precio: 64.0
+agotado: true
+destacado: false

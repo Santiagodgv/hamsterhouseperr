@@ -1,0 +1,12 @@
+nombre: Piñas naturales pequeñas
+categoria: juguetes
+orden: 163
+imagen: /src/assets/img/productos/juguetes-08.webp
+descripcion: 'Piñitas naturales: decoración y juguete a la vez.'
+presentaciones:
+- medida: 1 piña
+  precio: 2.0
+- medida: 3 piñas
+  precio: 5.0
+agotado: false
+destacado: false

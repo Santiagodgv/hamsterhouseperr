@@ -1,0 +1,11 @@
+nombre: Casita fresa
+categoria: casitas
+orden: 107
+imagen: /src/assets/img/productos/casitas-03.webp
+descripcion: 'Casita de cerámica con forma de fresa: dulce y fresca.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: Cerámica
+agotado: false
+destacado: false

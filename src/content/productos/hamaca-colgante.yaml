@@ -1,0 +1,12 @@
+nombre: Hamaca colgante
+categoria: casitas
+orden: 114
+imagen: /src/assets/img/productos/casitas-10.webp
+descripcion: 'Hamaca colgante: siesta en las alturas.'
+presentaciones:
+- medida: ''
+  precio: 25.0
+- medida: Con opción de
+  precio: 35.0
+agotado: false
+destacado: false

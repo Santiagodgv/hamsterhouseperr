@@ -1,0 +1,11 @@
+nombre: Galletas hojas
+categoria: alimento
+orden: 14
+imagen: /src/assets/img/productos/alimento-14.webp
+descripcion: 'Galletitas con forma de hojita y sabor a plátano: un detalle lindo para su cuenco.'
+presentaciones:
+- medida: 5 unidades
+  precio: 5.0
+detalle: Sabor plátano
+agotado: true
+destacado: false

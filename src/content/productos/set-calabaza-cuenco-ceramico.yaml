@@ -1,0 +1,11 @@
+nombre: Set Calabaza + Cuenco cerámico
+categoria: casitas
+orden: 123
+imagen: /src/assets/img/productos/casitas-19.webp
+descripcion: 'Set de casita calabaza y cuenco de cerámica: hogar y comedor a juego.'
+presentaciones:
+- medida: ''
+  precio: 42.0
+detalle: Para hámster y ratón
+agotado: false
+destacado: false

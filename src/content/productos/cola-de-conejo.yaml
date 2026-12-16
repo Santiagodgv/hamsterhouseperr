@@ -1,0 +1,12 @@
+nombre: Cola de conejo
+categoria: flores
+orden: 83
+imagen: /src/assets/img/productos/flores-08.webp
+descripcion: 'Cola de conejo: mullida y suave como un pompón.'
+presentaciones:
+- medida: mediano
+  precio: 4.0
+- medida: Grande
+  precio: 6.5
+agotado: false
+destacado: false

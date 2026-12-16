@@ -1,0 +1,11 @@
+nombre: Puente colorido
+categoria: juguetes
+orden: 159
+imagen: /src/assets/img/productos/juguetes-04.webp
+descripcion: 'Puente colorido: un toque de color para cruzar.'
+presentaciones:
+- medida: ''
+  precio: 15.0
+detalle: Agotado · Hámster, jerbo y ratón
+agotado: true
+destacado: false

@@ -1,0 +1,11 @@
+nombre: Túnel de madera
+categoria: juguetes
+orden: 158
+imagen: /src/assets/img/productos/juguetes-03.webp
+descripcion: 'Túnel de madera: un pasaje secreto para ir y venir.'
+presentaciones:
+- medida: ''
+  precio: 20.0
+detalle: Agotado · Hámster, jerbo y ratón
+agotado: true
+destacado: false

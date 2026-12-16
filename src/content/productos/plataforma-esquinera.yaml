@@ -1,0 +1,11 @@
+nombre: Plataforma esquinera
+categoria: plataformas
+orden: 143
+imagen: /src/assets/img/productos/plataformas-02.webp
+descripcion: 'Plataforma esquinera: aprovecha el rincón y suma un nivel.'
+presentaciones:
+- medida: ''
+  precio: 20.0
+detalle: 17x17 cm, altura 13 cm
+agotado: true
+destacado: false

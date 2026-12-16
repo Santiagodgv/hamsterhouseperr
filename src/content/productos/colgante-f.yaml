@@ -1,0 +1,11 @@
+nombre: Colgante “F”
+categoria: juguetes
+orden: 171
+imagen: /src/assets/img/productos/juguetes-16.webp
+descripcion: 'Colgante F, el más especial de la serie: para colgar y jugar.'
+presentaciones:
+- medida: ''
+  precio: 17.0
+detalle: Agotado · Hámster, jerbo y ratón
+agotado: true
+destacado: false

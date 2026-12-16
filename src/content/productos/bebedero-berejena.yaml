@@ -1,0 +1,11 @@
+nombre: Bebedero Berejena
+categoria: bebederos
+orden: 23
+imagen: /src/assets/img/productos/bebederos-05.webp
+descripcion: Set de cuenco y bebedero con filtro, listo para instalar y con personalidad propia.
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: 'Incluye cuenco y bebedero con filtro. Capacidad: 80 ml'
+agotado: false
+destacado: true

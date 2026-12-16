@@ -1,0 +1,11 @@
+nombre: Transportador grande
+categoria: transporte
+orden: 194
+imagen: /src/assets/img/productos/transporte-03.webp
+descripcion: 'Transportador grande: más espacio para viajar cómodo.'
+presentaciones:
+- medida: ''
+  precio: 50.0
+detalle: Hámster, jerbo, rata, ratón y erizo
+agotado: false
+destacado: false

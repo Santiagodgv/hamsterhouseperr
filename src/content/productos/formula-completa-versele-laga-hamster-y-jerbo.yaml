@@ -1,0 +1,16 @@
+nombre: Fórmula completa Versele-Laga · Hámster y jerbo
+categoria: alimento
+orden: 3
+imagen: /src/assets/img/productos/alimento-03.webp
+descripcion: 'Fórmula completa en una sola mezcla de granos y croquetas: nutrición equilibrada en cada bocado.'
+presentaciones:
+- medida: 250 g
+  precio: 20.0
+- medida: 500 g
+  precio: 38.0
+- medida: 1 kg
+  precio: 70.0
+- medida: 2 kg
+  precio: 115.0
+agotado: false
+destacado: false

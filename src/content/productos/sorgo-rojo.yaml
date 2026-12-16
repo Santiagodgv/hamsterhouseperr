@@ -1,0 +1,12 @@
+nombre: Sorgo rojo
+categoria: flores
+orden: 104
+imagen: /src/assets/img/productos/flores-29.webp
+descripcion: 'Sorgo rojo: espigas rojizas con look otoñal.'
+presentaciones:
+- medida: mediano
+  precio: 5.0
+- medida: Grande
+  precio: 8.5
+agotado: true
+destacado: false

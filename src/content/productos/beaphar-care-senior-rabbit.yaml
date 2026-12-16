@@ -1,0 +1,11 @@
+nombre: Beaphar Care+ · Senior Rabbit
+categoria: alimento
+orden: 11
+imagen: /src/assets/img/productos/alimento-11.webp
+descripcion: 'Care+ pensado para conejos senior: un buen alimento para sus años dorados.'
+presentaciones:
+- medida: 1.5 kg
+  precio: 75.0
+detalle: Alimento para conejo senior
+agotado: false
+destacado: false

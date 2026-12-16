@@ -1,0 +1,11 @@
+nombre: Disco giratorio
+categoria: ruedas
+orden: 63
+imagen: /src/assets/img/productos/ruedas-06.webp
+descripcion: 'Disco giratorio de 18 cm: un giro divertido para quienes aman el movimiento.'
+presentaciones:
+- medida: ''
+  precio: 25.0
+detalle: 18 cm de diámetro
+agotado: false
+destacado: false

@@ -1,0 +1,34 @@
+---
+import type { Categoria } from '../lib/contenido';
+const { ajustes, categorias } = Astro.props as { ajustes: any; categorias: Categoria[] };
+const wa = `https://wa.me/${ajustes.whatsapp}`;
+---
+<footer class="ft">
+  <div class="w ftg">
+    <div>
+      <b class="ftt">{ajustes.nombre}</b>
+      <p>{ajustes.eslogan}</p>
+      <p><a class="btn wa" href={wa} target="_blank" rel="noopener">💬 WhatsApp {ajustes.whatsappVisible}</a></p>
+      <p class="soc2">
+        {ajustes.instagram && <a href={ajustes.instagram} target="_blank" rel="noopener">Instagram</a>}
+        {ajustes.tiktok && <a href={ajustes.tiktok} target="_blank" rel="noopener">TikTok</a>}
+      </p>
+    </div>
+    <nav aria-label="Productos">
+      <b class="ftt">Productos</b>
+      <ul>{categorias.map((c) => <li><a href={c.ruta}>{c.nombre}</a></li>)}</ul>
+    </nav>
+    <nav aria-label="Información">
+      <b class="ftt">Información</b>
+      <ul>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/contacto/">Contacto, envíos y términos</a></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="cp w" data-creator="SANTIGRAPHPE">
+    © {new Date().getFullYear()} {ajustes.nombre}. Todos los derechos reservados.<br />
+    Diseño y desarrollo web: <a class="cpl" href="https://www.instagram.com/santigraphpe/" target="_blank" rel="noopener"><b>SANTIGRAPHPE</b></a>.
+    Prohibida la copia, reproducción o distribución total o parcial de este sitio sin autorización del autor.
+  </p>
+</footer>

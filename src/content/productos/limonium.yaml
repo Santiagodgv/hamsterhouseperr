@@ -1,0 +1,12 @@
+nombre: Limonium
+categoria: flores
+orden: 86
+imagen: /src/assets/img/productos/flores-11.webp
+descripcion: 'Limonium: florecitas secas en ramilletes llenos de color.'
+presentaciones:
+- medida: mediano
+  precio: 5.0
+- medida: Grande
+  precio: 8.0
+agotado: false
+destacado: false

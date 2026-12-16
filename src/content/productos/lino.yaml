@@ -1,0 +1,12 @@
+nombre: Lino
+categoria: flores
+orden: 78
+imagen: /src/assets/img/productos/flores-03.webp
+descripcion: 'Ramito fino de lino: ligero y elegante.'
+presentaciones:
+- medida: mediano
+  precio: 5.0
+- medida: Grande
+  precio: 8.0
+agotado: false
+destacado: false

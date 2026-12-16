@@ -1,0 +1,11 @@
+nombre: Rueda silenciosa 30 cm
+categoria: ruedas
+orden: 60
+imagen: /src/assets/img/productos/ruedas-03.webp
+descripcion: 'Rueda silenciosa de 30 cm para los más grandes: zancadas largas y espalda recta.'
+presentaciones:
+- medida: ''
+  precio: 90.0
+detalle: Sirios, ratas, erizos y jerbos
+agotado: false
+destacado: false

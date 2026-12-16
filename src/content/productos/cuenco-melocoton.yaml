@@ -1,0 +1,11 @@
+nombre: Cuenco Melocotón
+categoria: bebederos
+orden: 31
+imagen: /src/assets/img/productos/bebederos-13.webp
+descripcion: 'Cuenco de cerámica inspirado en un durazno: dulce, redondo y fresco.'
+presentaciones:
+- medida: ''
+  precio: 10.0
+detalle: 'Material: cerámica'
+agotado: false
+destacado: false

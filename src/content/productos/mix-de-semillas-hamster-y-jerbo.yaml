@@ -1,0 +1,14 @@
+nombre: Mix de semillas · Hámster y jerbo
+categoria: alimento
+orden: 1
+imagen: /src/assets/img/productos/alimento-01.webp
+descripcion: Un mosaico de semillas de distintas formas y colores para llenar cachetes y despertar el instinto de forrajeo.
+presentaciones:
+- medida: 250 g
+  precio: 10.0
+- medida: 500 g
+  precio: 15.0
+- medida: 1 kg
+  precio: 25.0
+agotado: false
+destacado: false

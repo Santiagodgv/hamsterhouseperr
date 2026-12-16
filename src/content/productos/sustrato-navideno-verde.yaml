@@ -1,0 +1,14 @@
+nombre: Sustrato navideño verde
+categoria: navidad
+orden: 204
+imagen: /src/assets/img/productos/navidad-01.webp
+descripcion: 'Sustrato navideño verde: un bosque de pinos para cavar.'
+presentaciones:
+- medida: 250 g
+  precio: 25.0
+- medida: 500 g
+  precio: 40.0
+- medida: 1 kg
+  precio: 75.0
+agotado: false
+destacado: false

@@ -1,0 +1,24 @@
+---
+const { datos } = Astro.props as { datos: Record<string, unknown> };
+const json = JSON.stringify(datos).replace(/</g, '\\u003c');
+---
+<div id="pet" role="button" tabindex="0" aria-label="Patroclo, hámster virtual: toca para que te diga algo">
+  <div id="pb" role="status" aria-live="polite"></div>
+  <svg viewBox="0 0 120 110" aria-hidden="true">
+    <ellipse cx="60" cy="102" rx="34" ry="5" fill="#3d2a20" opacity=".12"/>
+    <g class="ear l"><ellipse cx="26" cy="38" rx="14" ry="15" fill="#e9a66d"/><ellipse cx="26" cy="39" rx="8" ry="9" fill="#ffc9c9"/></g>
+    <g class="ear r"><ellipse cx="94" cy="38" rx="14" ry="15" fill="#e9a66d"/><ellipse cx="94" cy="39" rx="8" ry="9" fill="#ffc9c9"/></g>
+    <ellipse cx="60" cy="66" rx="46" ry="38" fill="#f4b97f"/>
+    <ellipse cx="60" cy="80" rx="30" ry="22" fill="#fff4e2"/>
+    <path d="M44 30c4-8 10-12 16-12s12 4 16 12c-6-4-10-5-16-5s-10 1-16 5z" fill="#e08f55"/>
+    <g class="eye"><ellipse cx="41" cy="62" rx="7.5" ry="9" fill="#3d2a20"/><circle cx="38.6" cy="58.5" r="3" fill="#fff"/><circle cx="43.5" cy="65" r="1.5" fill="#fff"/></g>
+    <g class="eye"><ellipse cx="79" cy="62" rx="7.5" ry="9" fill="#3d2a20"/><circle cx="76.6" cy="58.5" r="3" fill="#fff"/><circle cx="81.5" cy="65" r="1.5" fill="#fff"/></g>
+    <ellipse cx="29" cy="76" rx="8" ry="5" fill="#ff9fb0" opacity=".75"/><ellipse cx="91" cy="76" rx="8" ry="5" fill="#ff9fb0" opacity=".75"/>
+    <ellipse cx="60" cy="72" rx="3.4" ry="2.6" fill="#d9657d"/>
+    <path d="M60 74.5v2.5M54 79c2.5 3 6 3 6 0 0 3 3.5 3 6 0" fill="none" stroke="#7a3f33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="44" cy="100" rx="9" ry="5" fill="#f4b97f"/><ellipse cx="76" cy="100" rx="9" ry="5" fill="#f4b97f"/>
+    <ellipse cx="41" cy="93" rx="6" ry="6.5" fill="#fff4e2"/><ellipse cx="79" cy="93" rx="6" ry="6.5" fill="#fff4e2"/>
+    <path class="spk" d="M104 18l2.2 5.2 5.2 2.2-5.2 2.2-2.2 5.2-2.2-5.2-5.2-2.2 5.2-2.2z" fill="#ffd36e"/>
+  </svg>
+</div>
+<script type="application/json" id="hh-patroclo" set:html={json}></script>

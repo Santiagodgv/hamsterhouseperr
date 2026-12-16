@@ -1,0 +1,11 @@
+nombre: Comedero Pancito
+categoria: bebederos
+orden: 37
+imagen: /src/assets/img/productos/bebederos-19.webp
+descripcion: 'Comedero de cerámica inspirado en un pancito: calentito y simpático.'
+presentaciones:
+- medida: ''
+  precio: 20.0
+detalle: 'Material: cerámica'
+agotado: false
+destacado: false

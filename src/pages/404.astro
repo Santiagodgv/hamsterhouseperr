@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { contenido } from '../lib/contenido';
+const { categorias } = await contenido();
+---
+<Base titulo="Página no encontrada | Hamster House Perú" descripcion="Esta página no existe." ruta="/404/" noindex>
+  <div class="w head" style="text-align:center;padding:60px 16px">
+    <h1>🐹 Ups, esta página se escondió</h1>
+    <p class="intro">No encontramos lo que buscabas. Prueba con alguna de nuestras categorías:</p>
+    <div class="chips" style="justify-content:center;flex-wrap:wrap">
+      <a class="chip on" href="/">Inicio</a>
+      {categorias.map((c) => <a class="chip" href={c.ruta}>{c.emoji} {c.nombre.split(' ')[0]}</a>)}
+    </div>
+  </div>
+</Base>

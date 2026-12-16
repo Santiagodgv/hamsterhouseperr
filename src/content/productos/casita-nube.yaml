@@ -1,0 +1,11 @@
+nombre: Casita Nube
+categoria: casitas
+orden: 131
+imagen: /src/assets/img/productos/casitas-27.webp
+descripcion: 'Casita con forma de nube: para dormir como en el cielo.'
+presentaciones:
+- medida: ''
+  precio: 30.0
+detalle: Hámster, jerbo y ratón · Sin stock
+agotado: true
+destacado: false

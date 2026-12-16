@@ -1,0 +1,14 @@
+nombre: Heno de hierba timotea
+categoria: sustratos
+orden: 71
+imagen: /src/assets/img/productos/sustratos-08.webp
+descripcion: 'Heno de timotea: aroma a campo para comer, esconderse y armar su nido.'
+presentaciones:
+- medida: 50 g
+  precio: 10.0
+- medida: 100 g
+  precio: 15.0
+- medida: 200 g
+  precio: 25.0
+agotado: false
+destacado: false

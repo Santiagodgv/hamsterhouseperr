@@ -1,0 +1,11 @@
+nombre: Statice fucsia
+categoria: flores
+orden: 88
+imagen: /src/assets/img/productos/flores-13.webp
+descripcion: 'Statice fucsia: color intenso para un rincón vibrante.'
+presentaciones:
+- medida: mediano
+  precio: 4.5
+detalle: Grande S/ 7 · Agotado
+agotado: true
+destacado: false

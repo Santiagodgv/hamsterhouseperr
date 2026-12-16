@@ -1,0 +1,11 @@
+nombre: Cuenco Amarillo
+categoria: bebederos
+orden: 33
+imagen: /src/assets/img/productos/bebederos-15.webp
+descripcion: 'Cuenco de cerámica en amarillo: un destello de sol para su rincón de comida.'
+presentaciones:
+- medida: ''
+  precio: 10.0
+detalle: 'Material: cerámica'
+agotado: false
+destacado: false

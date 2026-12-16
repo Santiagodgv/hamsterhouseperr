@@ -1,0 +1,11 @@
+nombre: Comedero Limón
+categoria: bebederos
+orden: 32
+imagen: /src/assets/img/productos/bebederos-14.webp
+descripcion: 'Comedero de cerámica con aire de limón: un toque cítrico y alegre.'
+presentaciones:
+- medida: ''
+  precio: 10.0
+detalle: 'Material: cerámica'
+agotado: false
+destacado: false

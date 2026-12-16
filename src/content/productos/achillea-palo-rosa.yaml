@@ -1,0 +1,11 @@
+nombre: Achillea palo rosa
+categoria: flores
+orden: 100
+imagen: /src/assets/img/productos/flores-25.webp
+descripcion: 'Achillea en palo rosa: un tono suave y cálido.'
+presentaciones:
+- medida: mediano
+  precio: 5.0
+detalle: Grande S/ 8 · Agotado
+agotado: true
+destacado: false

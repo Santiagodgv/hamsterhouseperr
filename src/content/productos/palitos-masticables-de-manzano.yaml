@@ -1,0 +1,12 @@
+nombre: Palitos masticables de manzano
+categoria: juguetes
+orden: 162
+imagen: /src/assets/img/productos/juguetes-07.webp
+descripcion: 'Palitos de manzano: aroma frutal para roer.'
+presentaciones:
+- medida: 5 unid.
+  precio: 4.5
+- medida: 10 unidades
+  precio: 9.0
+agotado: true
+destacado: false

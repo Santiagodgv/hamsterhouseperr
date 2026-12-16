@@ -1,0 +1,11 @@
+nombre: Camita León
+categoria: casitas
+orden: 141
+imagen: /src/assets/img/productos/casitas-37.webp
+descripcion: 'Camita león: melena de rey de la selva.'
+presentaciones:
+- medida: ''
+  precio: 30.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

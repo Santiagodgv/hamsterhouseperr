@@ -1,0 +1,11 @@
+nombre: Zanahoria masticable
+categoria: juguetes
+orden: 181
+imagen: /src/assets/img/productos/juguetes-26.webp
+descripcion: 'Zanahoria masticable: parece de huerto, sirve de mordedor.'
+presentaciones:
+- medida: ''
+  precio: 20.0
+detalle: Roedores y conejos
+agotado: false
+destacado: false

@@ -1,0 +1,11 @@
+nombre: Plataforma grande
+categoria: plataformas
+orden: 145
+imagen: /src/assets/img/productos/plataformas-04.webp
+descripcion: 'Plataforma grande: una terraza amplia para observar el hábitat.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: 35x18 cm, altura 17 cm
+agotado: false
+destacado: false

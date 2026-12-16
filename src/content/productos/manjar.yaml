@@ -1,0 +1,11 @@
+nombre: Manjar
+categoria: alimento
+orden: 16
+imagen: /src/assets/img/productos/alimento-16.webp
+descripcion: 'Bocadito de plátano y sésamo con corazón de zanahoria: un mini postre.'
+presentaciones:
+- medida: 1 unid.
+  precio: 2.0
+detalle: Plátano y sésamo con centro de zanahoria
+agotado: false
+destacado: false

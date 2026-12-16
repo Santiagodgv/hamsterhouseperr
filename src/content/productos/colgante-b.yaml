@@ -1,0 +1,11 @@
+nombre: Colgante “B”
+categoria: juguetes
+orden: 167
+imagen: /src/assets/img/productos/juguetes-12.webp
+descripcion: 'Colgante B: adorna el hábitat y invita a trepar y roer.'
+presentaciones:
+- medida: ''
+  precio: 10.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

@@ -1,0 +1,11 @@
+nombre: Set mordedores “C”
+categoria: juguetes
+orden: 157
+imagen: /src/assets/img/productos/juguetes-02.webp
+descripcion: 'Set con luffa, caña de azúcar, piñas y zanahoria de cuerda: un picnic para roer.'
+presentaciones:
+- medida: ''
+  precio: 30.0
+detalle: Luffa, caña de azúcar, piñas, zanahoria de cuerda y más
+agotado: false
+destacado: false

@@ -1,0 +1,11 @@
+nombre: Cabaña madera A
+categoria: casitas
+orden: 127
+imagen: /src/assets/img/productos/casitas-23.webp
+descripcion: 'Cabaña de madera de estilo rústico: un chalet en miniatura.'
+presentaciones:
+- medida: ''
+  precio: 38.0
+detalle: Hámster, jerbo, ratón y rata
+agotado: false
+destacado: false

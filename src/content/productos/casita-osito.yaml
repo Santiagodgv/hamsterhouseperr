@@ -1,0 +1,11 @@
+nombre: Casita osito
+categoria: casitas
+orden: 106
+imagen: /src/assets/img/productos/casitas-02.webp
+descripcion: 'Casita con carita de osito: ternura para dormir.'
+presentaciones:
+- medida: ''
+  precio: 25.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

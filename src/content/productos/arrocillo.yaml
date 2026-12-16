@@ -1,0 +1,12 @@
+nombre: Arrocillo
+categoria: flores
+orden: 82
+imagen: /src/assets/img/productos/flores-07.webp
+descripcion: 'Arrocillo: granitos finos que cuelgan como diminutas gotas.'
+presentaciones:
+- medida: mediano
+  precio: 5.0
+- medida: Grande
+  precio: 8.0
+agotado: false
+destacado: false

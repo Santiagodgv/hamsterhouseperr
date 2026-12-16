@@ -1,0 +1,16 @@
+nombre: Terrario de vidrio 5.5 mm
+categoria: habitats
+orden: 198
+imagen: /src/assets/img/productos/habitats-01.webp
+descripcion: 'Terrario de vidrio de 5.5 mm: una vitrina transparente para ver todo su mundo.'
+presentaciones:
+- medida: 80 x 50 x 50 cm
+  precio: 200.0
+- medida: 80 x 50 x 60 cm
+  precio: 225.0
+- medida: 100 x 50 x 50 cm
+  precio: 230.0
+- medida: 120 x 60 x 60 cm
+  precio: 300.0
+agotado: false
+destacado: false

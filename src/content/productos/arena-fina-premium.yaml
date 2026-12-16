@@ -1,0 +1,11 @@
+nombre: Arena fina premium
+categoria: bano
+orden: 41
+imagen: /src/assets/img/productos/bano-01.webp
+descripcion: 'Arena fina y suave para ducha: que se revuelque como en un spa.'
+presentaciones:
+- medida: 1 kg
+  precio: 20.0
+detalle: 2 kg S/ 36 · 3 kg S/ 45. Ideal para ducha
+agotado: false
+destacado: false

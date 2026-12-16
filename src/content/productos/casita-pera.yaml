@@ -1,0 +1,11 @@
+nombre: Casita pera
+categoria: casitas
+orden: 109
+imagen: /src/assets/img/productos/casitas-05.webp
+descripcion: 'Casita de cerámica con forma de pera: suave y redondita.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: Cerámica
+agotado: true
+destacado: false

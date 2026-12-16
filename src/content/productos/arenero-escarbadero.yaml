@@ -1,0 +1,11 @@
+nombre: Arenero / Escarbadero
+categoria: bano
+orden: 48
+imagen: /src/assets/img/productos/bano-08.webp
+descripcion: 'Un espacio amplio para ducha, escarbar o forrajear: un patio de juegos en miniatura.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: Ideal para ducha / caja de forrajeo
+agotado: false
+destacado: false

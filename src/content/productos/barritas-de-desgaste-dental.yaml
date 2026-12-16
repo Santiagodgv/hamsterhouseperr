@@ -1,0 +1,11 @@
+nombre: Barritas de desgaste dental
+categoria: alimento
+orden: 13
+imagen: /src/assets/img/productos/alimento-13.webp
+descripcion: 'Barritas para roer: diversión que además ayuda a desgastar sus dientes.'
+presentaciones:
+- medida: 1 barrita
+  precio: 7.0
+detalle: 2 barritas S/ 10 · 3 o más S/ 4 cada una
+agotado: false
+destacado: true

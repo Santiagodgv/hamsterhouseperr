@@ -1,0 +1,11 @@
+nombre: Lecho de Maíz Natural
+categoria: sustratos
+orden: 75
+imagen: /src/assets/img/productos/sustratos-12.webp
+descripcion: 'Lecho de maíz natural: suave, claro y de aspecto limpio.'
+presentaciones:
+- medida: 100 g
+  precio: 15.0
+detalle: 200 g S/ 25. Agotado
+agotado: true
+destacado: false

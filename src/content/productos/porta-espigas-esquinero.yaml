@@ -1,0 +1,10 @@
+nombre: Porta espigas esquinero
+categoria: plataformas
+orden: 154
+descripcion: 'Soporte esquinero para espigas: comer como en un jardín (espigas no incluidas).'
+presentaciones:
+- medida: ''
+  precio: 30.0
+detalle: No incluye espigas
+agotado: true
+destacado: false

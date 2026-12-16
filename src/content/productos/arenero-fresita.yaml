@@ -1,0 +1,11 @@
+nombre: Arenero Fresita
+categoria: bano
+orden: 54
+imagen: /src/assets/img/productos/bano-14.webp
+descripcion: 'Arenero con diseño de fresita: dulce y útil para forrajeo o baño.'
+presentaciones:
+- medida: ''
+  precio: 33.0
+detalle: 'Usos: caja de forrajeo / arenero'
+agotado: false
+destacado: false

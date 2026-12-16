@@ -1,0 +1,11 @@
+nombre: Comedero corazón
+categoria: bebederos
+orden: 30
+imagen: /src/assets/img/productos/bebederos-12.webp
+descripcion: Comedero de cerámica en forma de corazón, disponible en varios colores.
+presentaciones:
+- medida: ''
+  precio: 8.0
+detalle: 'Material: cerámica. Varios colores'
+agotado: false
+destacado: false

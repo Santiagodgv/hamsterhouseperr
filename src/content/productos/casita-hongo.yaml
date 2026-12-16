@@ -1,0 +1,11 @@
+nombre: Casita Hongo
+categoria: casitas
+orden: 121
+imagen: /src/assets/img/productos/casitas-17.webp
+descripcion: 'Casita hongo de cerámica: salida de un bosque encantado.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: Cerámica · Hámster y rata
+agotado: false
+destacado: false

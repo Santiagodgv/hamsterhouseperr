@@ -1,0 +1,11 @@
+nombre: Siempre vivas con tallo
+categoria: flores
+orden: 97
+imagen: /src/assets/img/productos/flores-22.webp
+descripcion: 'Siempre vivas con tallo: colores que no se apagan, ideales para armar ramitos.'
+presentaciones:
+- medida: 2 ramitas
+  precio: 6.0
+detalle: 3 ramitas S/ 8.50 · Agotado
+agotado: true
+destacado: false

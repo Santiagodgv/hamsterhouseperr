@@ -1,0 +1,11 @@
+nombre: Rueda silenciosa 21 cm
+categoria: ruedas
+orden: 58
+imagen: /src/assets/img/productos/ruedas-01.webp
+descripcion: 'Rueda silenciosa y compacta: la talla justa para hámsters rusos y ratones.'
+presentaciones:
+- medida: ''
+  precio: 60.0
+detalle: Hámster ruso y ratones
+agotado: false
+destacado: false

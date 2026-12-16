@@ -1,0 +1,11 @@
+nombre: Set de limpieza sandía
+categoria: transporte
+orden: 195
+imagen: /src/assets/img/productos/transporte-04.webp
+descripcion: 'Set de limpieza sandía: ordenar nunca fue tan fresco.'
+presentaciones:
+- medida: ''
+  precio: 15.0
+detalle: Para limpiar el hábitat
+agotado: true
+destacado: false

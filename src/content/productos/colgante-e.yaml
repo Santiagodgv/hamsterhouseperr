@@ -1,0 +1,11 @@
+nombre: Colgante “E”
+categoria: juguetes
+orden: 170
+imagen: /src/assets/img/productos/juguetes-15.webp
+descripcion: 'Colgante E: un diseño más elaborado para colgar y jugar.'
+presentaciones:
+- medida: ''
+  precio: 14.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

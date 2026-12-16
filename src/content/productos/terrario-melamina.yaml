@@ -1,0 +1,16 @@
+nombre: Terrario melamina
+categoria: habitats
+orden: 199
+imagen: /src/assets/img/productos/habitats-02.webp
+descripcion: 'Terrario de melamina: acabado elegante, de mueble.'
+presentaciones:
+- medida: 80 x 50 x 50 cm
+  precio: 350.0
+- medida: 80 x 50 x 65 cm
+  precio: 380.0
+- medida: 100 x 50 x 50 cm
+  precio: 400.0
+- medida: 100 x 50 x 65 cm
+  precio: 430.0
+agotado: false
+destacado: false

@@ -1,0 +1,12 @@
+nombre: Galleta Pececito
+categoria: alimento
+orden: 17
+imagen: /src/assets/img/productos/alimento-17.webp
+descripcion: 'Galletita con forma de pececito, de manzana y plátano: pequeña, dulce y adorable.'
+presentaciones:
+- medida: 1 unid.
+  precio: 1.0
+- medida: Manzana y plátano. 6 o más a
+  precio: 0.7
+agotado: false
+destacado: false

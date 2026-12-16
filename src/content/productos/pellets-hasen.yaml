@@ -1,0 +1,14 @@
+nombre: Pellets Hasen
+categoria: sustratos
+orden: 72
+imagen: /src/assets/img/productos/sustratos-09.webp
+descripcion: 'Pellets prácticos en bolsa grande: una base limpia para el hábitat.'
+presentaciones:
+- medida: 2 kg
+  precio: 25.5
+- medida: 5 kg
+  precio: 45.0
+- medida: 10 kg
+  precio: 70.0
+agotado: false
+destacado: false

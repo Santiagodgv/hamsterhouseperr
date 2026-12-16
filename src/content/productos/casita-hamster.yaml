@@ -1,0 +1,11 @@
+nombre: Casita Hamster
+categoria: casitas
+orden: 117
+imagen: /src/assets/img/productos/casitas-13.webp
+descripcion: Casita sencilla y práctica con aire clásico.
+presentaciones:
+- medida: ''
+  precio: 15.0
+detalle: Hámster, jerbo y rata
+agotado: false
+destacado: false

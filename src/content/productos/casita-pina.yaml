@@ -1,0 +1,11 @@
+nombre: Casita Piña
+categoria: casitas
+orden: 124
+imagen: /src/assets/img/productos/casitas-20.webp
+descripcion: 'Casita con forma de piña: tropical y divertida.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: Hámster, jerbo y rata
+agotado: false
+destacado: false

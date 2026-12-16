@@ -1,0 +1,12 @@
+nombre: Tupper jaula 82 x 48 x 35 cm
+categoria: habitats
+orden: 202
+imagen: /src/assets/img/productos/habitats-05.webp
+descripcion: 'Tupper jaula de formato ancho: espacio para correr y explorar.'
+presentaciones:
+- medida: ''
+  precio: 150.0
+- medida: Con malla elevada
+  precio: 160.0
+agotado: false
+destacado: false

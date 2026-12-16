@@ -1,0 +1,11 @@
+nombre: Escaladera
+categoria: juguetes
+orden: 161
+imagen: /src/assets/img/productos/juguetes-06.webp
+descripcion: 'Escaladera: a subir peldaño por peldaño.'
+presentaciones:
+- medida: ''
+  precio: 20.0
+detalle: 20 x 8.7 x 16.5 cm
+agotado: false
+destacado: false

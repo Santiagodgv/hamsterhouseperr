@@ -1,0 +1,11 @@
+nombre: Comedero Margarita
+categoria: bebederos
+orden: 34
+imagen: /src/assets/img/productos/bebederos-16.webp
+descripcion: 'Comedero de cerámica en forma de margarita: floral y delicado.'
+presentaciones:
+- medida: ''
+  precio: 15.0
+detalle: 'Material: cerámica'
+agotado: false
+destacado: false

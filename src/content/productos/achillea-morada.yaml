@@ -1,0 +1,11 @@
+nombre: Achillea morada
+categoria: flores
+orden: 101
+imagen: /src/assets/img/productos/flores-26.webp
+descripcion: 'Achillea morada: un violeta profundo que da elegancia.'
+presentaciones:
+- medida: mediano
+  precio: 5.0
+detalle: Grande S/ 8 · Agotado
+agotado: true
+destacado: false

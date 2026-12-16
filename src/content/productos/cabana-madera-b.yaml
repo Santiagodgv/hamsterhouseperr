@@ -1,0 +1,11 @@
+nombre: Cabaña madera B
+categoria: casitas
+orden: 128
+imagen: /src/assets/img/productos/casitas-24.webp
+descripcion: 'Cabaña de madera B: otra versión rústica, también de chalet pequeño.'
+presentaciones:
+- medida: ''
+  precio: 38.0
+detalle: Hámster, jerbo, ratón y rata
+agotado: false
+destacado: false

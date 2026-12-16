@@ -1,0 +1,11 @@
+nombre: Estrella cerámica
+categoria: bebederos
+orden: 29
+imagen: /src/assets/img/productos/bebederos-11.webp
+descripcion: Cuenquito de cerámica en forma de estrella para comer con estilo.
+presentaciones:
+- medida: ''
+  precio: 6.0
+detalle: 'Material: cerámica'
+agotado: false
+destacado: false

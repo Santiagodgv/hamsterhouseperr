@@ -1,0 +1,11 @@
+nombre: Plataforma mediana
+categoria: plataformas
+orden: 152
+imagen: /src/assets/img/productos/plataformas-11.webp
+descripcion: 'Plataforma mediana: un nivel extra, simple y funcional.'
+presentaciones:
+- medida: ''
+  precio: 25.0
+detalle: 25 x 12 cm · Altura 13 cm
+agotado: false
+destacado: false

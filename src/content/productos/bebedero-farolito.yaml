@@ -1,0 +1,11 @@
+nombre: Bebedero farolito
+categoria: bebederos
+orden: 22
+imagen: /src/assets/img/productos/bebederos-04.webp
+descripcion: 'Bebedero con forma de farolito: un toque de cuento para el hábitat.'
+presentaciones:
+- medida: ''
+  precio: 30.0
+detalle: 'Material: plástico'
+agotado: false
+destacado: false

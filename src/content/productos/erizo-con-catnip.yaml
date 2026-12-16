@@ -1,0 +1,11 @@
+nombre: Erizo con catnip
+categoria: juguetes
+orden: 191
+imagen: /src/assets/img/productos/juguetes-36.webp
+descripcion: 'Erizo con catnip: un compañero de juegos para erizos, hurones y gatos.'
+presentaciones:
+- medida: ''
+  precio: 22.0
+detalle: Erizo, hurón y gato
+agotado: false
+destacado: false

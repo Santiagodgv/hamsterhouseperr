@@ -1,0 +1,12 @@
+nombre: Corteza de pino
+categoria: sustratos
+orden: 68
+imagen: /src/assets/img/productos/sustratos-05.webp
+descripcion: Corteza de pino que da al hábitat un aspecto de bosque.
+presentaciones:
+- medida: 150 g
+  precio: 10.0
+- medida: 300 g
+  precio: 17.0
+agotado: false
+destacado: false

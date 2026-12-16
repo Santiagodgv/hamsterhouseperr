@@ -1,0 +1,11 @@
+nombre: Casita Bruja
+categoria: casitas
+orden: 119
+imagen: /src/assets/img/productos/casitas-15.webp
+descripcion: 'Casita Bruja de resina: sombrero puntiagudo y mucho misterio.'
+presentaciones:
+- medida: ''
+  precio: 25.0
+detalle: Resina · Hámster, jerbo y rata
+agotado: false
+destacado: false

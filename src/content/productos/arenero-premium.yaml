@@ -1,0 +1,11 @@
+nombre: Arenero Premium
+categoria: bano
+orden: 52
+imagen: /src/assets/img/productos/bano-12.webp
+descripcion: 'Arenero premium para ducha: sencillo, firme y elegante.'
+presentaciones:
+- medida: ''
+  precio: 30.0
+detalle: Medidas no especificadas. Ideal para ducha
+agotado: false
+destacado: false

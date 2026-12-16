@@ -1,0 +1,11 @@
+nombre: Casita castillo
+categoria: casitas
+orden: 113
+imagen: /src/assets/img/productos/casitas-09.webp
+descripcion: 'Casita castillo: por una noche, tu roedor es rey.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: Hámster, jerbo, ratón y rata
+agotado: false
+destacado: false

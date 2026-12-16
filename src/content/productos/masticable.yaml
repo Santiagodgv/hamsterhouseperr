@@ -1,0 +1,11 @@
+nombre: Masticable
+categoria: juguetes
+orden: 182
+imagen: /src/assets/img/productos/juguetes-27.webp
+descripcion: 'Masticable para roedores y conejos: a roer sin parar.'
+presentaciones:
+- medida: ''
+  precio: 25.0
+detalle: Roedores y conejos
+agotado: false
+destacado: false

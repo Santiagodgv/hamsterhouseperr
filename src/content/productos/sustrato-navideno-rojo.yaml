@@ -1,0 +1,14 @@
+nombre: Sustrato navideño rojo
+categoria: navidad
+orden: 205
+imagen: /src/assets/img/productos/navidad-02.webp
+descripcion: 'Sustrato navideño rojo: el color de Papá Noel bajo sus patitas.'
+presentaciones:
+- medida: 250 g
+  precio: 25.0
+- medida: 500 g
+  precio: 40.0
+- medida: 1 kg
+  precio: 75.0
+agotado: false
+destacado: false

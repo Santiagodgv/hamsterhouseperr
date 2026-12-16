@@ -1,0 +1,11 @@
+nombre: Plataforma vista delantera grande
+categoria: plataformas
+orden: 151
+imagen: /src/assets/img/productos/plataformas-10.webp
+descripcion: 'Versión grande del balcón delantero: más espacio para pasear.'
+presentaciones:
+- medida: ''
+  precio: 38.0
+detalle: 36 x 14 x 16 cm
+agotado: false
+destacado: false

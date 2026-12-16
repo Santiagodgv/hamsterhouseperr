@@ -1,0 +1,10 @@
+nombre: Chozitas y hongos grandes
+categoria: plataformas
+orden: 155
+descripcion: 'Chozitas y hongos de cerámica: un pueblito decorativo, 2 por S/ 10.'
+presentaciones:
+- medida: 2 unidades
+  precio: 10.0
+detalle: Cerámica
+agotado: true
+destacado: false

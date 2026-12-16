@@ -1,0 +1,16 @@
+nombre: Sustrato importado
+categoria: sustratos
+orden: 65
+imagen: /src/assets/img/productos/sustratos-02.webp
+descripcion: Sustrato importado, mullido para cavar y explorar.
+presentaciones:
+- medida: 250 g
+  precio: 16.0
+- medida: 500 g
+  precio: 30.0
+- medida: 1 kg
+  precio: 55.0
+- medida: 2 kg
+  precio: 105.0
+agotado: false
+destacado: false

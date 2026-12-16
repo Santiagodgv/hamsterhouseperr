@@ -1,0 +1,11 @@
+nombre: Plataforma cookie
+categoria: plataformas
+orden: 144
+imagen: /src/assets/img/productos/plataformas-03.webp
+descripcion: 'Plataforma cookie de altura ajustable: inspirada en una galleta.'
+presentaciones:
+- medida: ''
+  precio: 38.0
+detalle: 30x15 cm, altura ajustable
+agotado: false
+destacado: false

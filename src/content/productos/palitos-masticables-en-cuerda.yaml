@@ -1,0 +1,11 @@
+nombre: Palitos masticables en cuerda
+categoria: juguetes
+orden: 180
+imagen: /src/assets/img/productos/juguetes-25.webp
+descripcion: 'Palitos masticables en cuerda: para colgar y roer.'
+presentaciones:
+- medida: ''
+  precio: 7.0
+detalle: 1 unidad · Roedores
+agotado: false
+destacado: false

@@ -1,0 +1,92 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import ProductCard from '../components/ProductCard.astro';
+import Faq from '../components/Faq.astro';
+import { contenido, foto, textoWhats } from '../lib/contenido';
+import { productosParaCliente } from '../lib/cliente';
+
+const { ajustes, inicio, categorias, destacados } = await contenido();
+const banner = foto(inicio.heroImagen);
+const logo = foto(ajustes.logo);
+const wa = textoWhats(ajustes.whatsapp, 'Hola Hamster House 🐹, quisiera hacer una consulta.');
+const productosJson = await productosParaCliente(destacados, categorias);
+const emoji = Object.fromEntries(categorias.map((c) => [c.id, c.emoji]));
+const origen = Astro.site!.href;
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: ajustes.nombre, url: origen, inLanguage: 'es-PE' },
+  {
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: inicio.preguntas.map((f) => ({ '@type': 'Question', name: f.pregunta, acceptedAnswer: { '@type': 'Answer', text: f.respuesta } })),
+  },
+];
+---
+<Base titulo={inicio.seoTitulo} descripcion={inicio.seoDescripcion} ruta="/" actual="inicio" productosJson={productosJson} jsonld={jsonld}>
+  <section class="hero">
+    <div class="banner">
+      {banner && <Image src={banner} alt="" width={1200} height={675} loading="eager" fetchpriority="high" widths={[640, 1200]} sizes="100vw" />}
+      <i class="sh"></i>
+    </div>
+    <div class="w hh">
+      {logo && <div class="logo"><Image src={logo} alt={`Logo de ${ajustes.nombre}`} width={140} height={140} loading="eager" /></div>}
+      <div class="ht">
+        <h1>{inicio.heroTitulo}</h1>
+        <p>{inicio.heroTexto}</p>
+        <div class="cta">
+          <a class="btn" href="#categorias">{inicio.botonPrincipal}</a>
+          <a class="btn wa" href={wa} target="_blank" rel="noopener">💬 {inicio.botonSecundario}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="w">
+    <section class="sec" id="categorias">
+      <h2>{inicio.categoriasTitulo}</h2>
+      <div class="cgrid">
+        {categorias.map((c, i) => (
+          <a class="ccard" href={c.ruta} style={`--d:${Math.min(i, 10)}`}>
+            <div class="cph">
+              {c.imagen ? <Image src={c.imagen} alt="" width={380} height={380} loading={i < 4 ? 'eager' : 'lazy'} decoding="async" /> : <span class="emo">{c.emoji}</span>}
+              <span class="cem" aria-hidden="true">{c.emoji}</span>
+            </div>
+            <h3>{c.nombre}</h3>
+            <p>{c.subtitulo}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    {destacados.length > 0 && (
+      <section class="sec">
+        <h2>{inicio.destacadosTitulo}</h2>
+        <div class="grid">{destacados.map((p) => <ProductCard p={p} emoji={emoji[p.categoria]} />)}</div>
+        <p class="note">{ajustes.fotosReferenciales}</p>
+      </section>
+    )}
+
+    <section class="sec">
+      <h2>{inicio.pasosTitulo}</h2>
+      <ol class="steps">
+        {inicio.pasos.map((p, i) => (
+          <li><span class="n">{i + 1}</span><b>{p.emoji} {p.titulo}</b><p>{p.texto}</p></li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="sec">
+      <h2>{inicio.razonesTitulo}</h2>
+      <div class="why">
+        {inicio.razones.map((r) => <div class="wc"><span aria-hidden="true">{r.emoji}</span><b>{r.titulo}</b><p>{r.texto}</p></div>)}
+      </div>
+    </section>
+
+    <Faq titulo={inicio.preguntasTitulo} items={inicio.preguntas} />
+
+    <section class="sec ctab">
+      <h2>{inicio.ctaTitulo}</h2>
+      <p>{inicio.ctaTexto}</p>
+      <a class="btn wa" href={wa} target="_blank" rel="noopener">💬 {inicio.botonSecundario}</a>
+    </section>
+  </div>
+</Base>

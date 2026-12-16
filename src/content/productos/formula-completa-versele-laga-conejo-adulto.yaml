@@ -1,0 +1,16 @@
+nombre: Fórmula completa Versele-Laga · Conejo adulto
+categoria: alimento
+orden: 5
+imagen: /src/assets/img/productos/alimento-05.webp
+descripcion: Fórmula completa para conejos adultos, lista para acompañar su heno de cada día.
+presentaciones:
+- medida: 250 g
+  precio: 17.0
+- medida: 500 g
+  precio: 32.5
+- medida: 1 kg
+  precio: 60.0
+- medida: 1.75 kg
+  precio: 90.0
+agotado: false
+destacado: false

@@ -1,0 +1,12 @@
+nombre: Mix de frutos secos
+categoria: alimento
+orden: 12
+imagen: /src/assets/img/productos/alimento-12.webp
+descripcion: 'Un puñadito de frutos secos: el snack perfecto para premiar y entretener.'
+presentaciones:
+- medida: 75 g
+  precio: 10.0
+- medida: 150 g
+  precio: 15.0
+agotado: false
+destacado: false

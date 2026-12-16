@@ -1,0 +1,11 @@
+nombre: Plataforma L con escalera “B”
+categoria: plataformas
+orden: 147
+imagen: /src/assets/img/productos/plataformas-06.webp
+descripcion: 'Plataforma en L con escalera ancha de 8 cm: para subir con comodidad.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: 28 x 17 x 13.5 cm · Escalera de 8 cm de ancho
+agotado: false
+destacado: false

@@ -1,0 +1,11 @@
+nombre: Plataforma vista delantera
+categoria: plataformas
+orden: 150
+imagen: /src/assets/img/productos/plataformas-09.webp
+descripcion: 'Plataforma de vista delantera: un balcón para ver el mundo.'
+presentaciones:
+- medida: ''
+  precio: 25.0
+detalle: 28 x 13.5 x 11 cm · Sin stock
+agotado: true
+destacado: false

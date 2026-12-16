@@ -1,0 +1,16 @@
+nombre: Sustrato natural
+categoria: sustratos
+orden: 64
+imagen: /src/assets/img/productos/sustratos-01.webp
+descripcion: Cama suave y natural para cavar túneles y armar su guarida.
+presentaciones:
+- medida: 250 g
+  precio: 15.0
+- medida: 500 g
+  precio: 27.5
+- medida: 1 kg
+  precio: 50.0
+- medida: 2 kg
+  precio: 97.0
+agotado: false
+destacado: false

@@ -1,0 +1,11 @@
+nombre: Colgante “D”
+categoria: juguetes
+orden: 169
+imagen: /src/assets/img/productos/juguetes-14.webp
+descripcion: 'Colgante D: un detalle para colgar y curiosear.'
+presentaciones:
+- medida: ''
+  precio: 10.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

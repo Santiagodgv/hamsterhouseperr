@@ -1,0 +1,11 @@
+nombre: Casita Petland
+categoria: casitas
+orden: 118
+imagen: /src/assets/img/productos/casitas-14.webp
+descripcion: Refugio de diseño sencillo y acogedor.
+presentaciones:
+- medida: ''
+  precio: 22.0
+detalle: Hámster, jerbo y rata
+agotado: false
+destacado: false

@@ -1,0 +1,11 @@
+nombre: Villa Bruja
+categoria: casitas
+orden: 132
+imagen: /src/assets/img/productos/casitas-28.webp
+descripcion: 'Villa Bruja: una mansión embrujada en miniatura.'
+presentaciones:
+- medida: ''
+  precio: 45.0
+detalle: Hámster, jerbo y rata
+agotado: false
+destacado: false

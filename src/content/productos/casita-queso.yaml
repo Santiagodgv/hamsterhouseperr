@@ -1,0 +1,11 @@
+nombre: Casita Queso
+categoria: casitas
+orden: 120
+imagen: /src/assets/img/productos/casitas-16.webp
+descripcion: 'Casita de cerámica en forma de queso: el sueño de todo ratón.'
+presentaciones:
+- medida: ''
+  precio: 25.0
+detalle: Cerámica · Sin stock
+agotado: true
+destacado: false

@@ -1,0 +1,11 @@
+nombre: Pack 5 ramos medianos
+categoria: flores
+orden: 98
+imagen: /src/assets/img/productos/flores-23.webp
+descripcion: 'Arma tu mini jardín: 5 ramitos medianos a tu elección.'
+presentaciones:
+- medida: ''
+  precio: 20.0
+detalle: Pack 10 medianos S/ 38. Puedes repetir ramitos
+agotado: false
+destacado: false

@@ -1,0 +1,11 @@
+nombre: Sube y baja
+categoria: juguetes
+orden: 179
+imagen: /src/assets/img/productos/juguetes-24.webp
+descripcion: Subibaja en colores variados para jugar.
+presentaciones:
+- medida: ''
+  precio: 22.0
+detalle: Hámster, jerbo y ratón · Colores variados
+agotado: false
+destacado: false

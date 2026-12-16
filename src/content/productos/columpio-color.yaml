@@ -1,0 +1,11 @@
+nombre: Columpio color
+categoria: juguetes
+orden: 176
+imagen: /src/assets/img/productos/juguetes-21.webp
+descripcion: 'Columpio de colores: un balanceo alegre.'
+presentaciones:
+- medida: ''
+  precio: 12.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

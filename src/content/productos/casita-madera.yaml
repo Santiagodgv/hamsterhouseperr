@@ -1,0 +1,11 @@
+nombre: Casita madera
+categoria: casitas
+orden: 105
+imagen: /src/assets/img/productos/casitas-01.webp
+descripcion: 'Casita de madera de líneas simples: refugio cálido y natural.'
+presentaciones:
+- medida: ''
+  precio: 22.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

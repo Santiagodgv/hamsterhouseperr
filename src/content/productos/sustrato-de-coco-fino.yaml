@@ -1,0 +1,16 @@
+nombre: Sustrato de coco fino
+categoria: sustratos
+orden: 66
+imagen: /src/assets/img/productos/sustratos-03.webp
+descripcion: 'Coco fino y esponjoso: textura de tierra suave, ideal para cavar.'
+presentaciones:
+- medida: 120 g
+  precio: 10.0
+- medida: 250 g
+  precio: 15.0
+- medida: 500 g
+  precio: 25.0
+- medida: 1 kg
+  precio: 45.0
+agotado: false
+destacado: false

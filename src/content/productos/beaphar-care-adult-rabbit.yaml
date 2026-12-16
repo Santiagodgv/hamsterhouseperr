@@ -1,0 +1,11 @@
+nombre: Beaphar Care+ · Adult Rabbit
+categoria: alimento
+orden: 10
+imagen: /src/assets/img/productos/alimento-10.webp
+descripcion: 'Care+ para conejos adultos: una rutina diaria con buen alimento.'
+presentaciones:
+- medida: 1.5 kg
+  precio: 75.0
+detalle: Alimento para conejo adulto
+agotado: false
+destacado: false

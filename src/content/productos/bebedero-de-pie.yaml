@@ -1,0 +1,11 @@
+nombre: Bebedero de pie
+categoria: bebederos
+orden: 20
+imagen: /src/assets/img/productos/bebederos-02.webp
+descripcion: 'Bebedero de pie en tonos celeste, rosado y blanco: práctico y de aire pastel.'
+presentaciones:
+- medida: ''
+  precio: 23.0
+detalle: 'Capacidad: 80 ml. Colores: celeste, rosado y blanco'
+agotado: false
+destacado: false

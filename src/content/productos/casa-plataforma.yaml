@@ -1,0 +1,11 @@
+nombre: Casa plataforma
+categoria: plataformas
+orden: 146
+imagen: /src/assets/img/productos/plataformas-05.webp
+descripcion: 'Casa plataforma: refugio abajo, mirador arriba.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: 22.5 x 18 x 8 cm
+agotado: false
+destacado: true

@@ -1,0 +1,11 @@
+nombre: Tupper jaula 77.5 x 47.4 x 45.7 cm
+categoria: habitats
+orden: 201
+imagen: /src/assets/img/productos/habitats-04.webp
+descripcion: 'Tupper jaula con más altura: espacio extra para trepar.'
+presentaciones:
+- medida: ''
+  precio: 150.0
+detalle: 'Con malla elevada S/ 160 · Medida con malla elevada: 77.5 x 47.5 x 45.7 cm'
+agotado: false
+destacado: false

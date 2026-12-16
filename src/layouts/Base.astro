@@ -1,0 +1,82 @@
+---
+import '@fontsource-variable/nunito';
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import CartUI from '../components/CartUI.astro';
+import Patroclo from '../components/Patroclo.astro';
+import { contenido } from '../lib/contenido';
+
+interface Props {
+  titulo: string; descripcion: string; ruta: string; actual?: string;
+  frasesPagina?: string[]; productosJson?: Record<string, unknown>; jsonld?: object[]; noindex?: boolean;
+}
+const { titulo, descripcion, ruta, actual = '', frasesPagina, productosJson, jsonld = [], noindex = false } = Astro.props;
+const { ajustes, categorias, patroclo } = await contenido();
+const canonical = new URL(ruta, Astro.site).href;
+const og = new URL('/og-image.jpg', Astro.site).href;
+const seguro = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
+
+const negocio = {
+  '@context': 'https://schema.org', '@type': 'PetStore', name: ajustes.nombre, url: new URL('/', Astro.site).href,
+  logo: new URL('/icon-512.png', Astro.site).href, image: og, telephone: `+${ajustes.whatsapp}`,
+  description: 'Alimento, casitas, ruedas, sustratos y hábitats para hámster, jerbo, rata, ratón y erizo.',
+  areaServed: 'PE', sameAs: [ajustes.instagram, ajustes.tiktok].filter(Boolean),
+};
+const config = {
+  whatsapp: ajustes.whatsapp, mensaje: ajustes.mensajePedido ?? '', nota: ajustes.notaCarrito ?? '',
+};
+const frasesPatroclo = {
+  activo: patroclo.activo, nombre: patroclo.nombre,
+  pagina: frasesPagina?.length ? frasesPagina : patroclo.hola,
+  hola: patroclo.hola, curiosidades: patroclo.curiosidades, secretos: patroclo.secretos, alAgregar: patroclo.alAgregar,
+};
+---
+<!doctype html>
+<!-- © SANTIGRAPHPE · Diseño y desarrollo original de Hamster House Perú. Todos los derechos reservados. [SGDGV-HHP-2026] -->
+<html lang="es-PE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{titulo}</title>
+    <meta name="description" content={descripcion} />
+    <link rel="canonical" href={canonical} />
+    <meta name="robots" content={noindex ? 'noindex,nofollow' : 'index,follow,max-image-preview:large'} />
+    <meta name="author" content="SANTIGRAPHPE" />
+    <meta name="theme-color" content="#2f4f3e" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_PE" />
+    <meta property="og:site_name" content={ajustes.nombre} />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={og} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={titulo} />
+    <meta name="twitter:description" content={descripcion} />
+    <meta name="twitter:image" content={og} />
+    <script type="application/ld+json" set:html={seguro(negocio)} />
+    {jsonld.map((j) => <script type="application/ld+json" set:html={seguro(j)} />)}
+  </head>
+  <body data-creator="SANTIGRAPHPE" data-build="SGDGV-HHP-2026">
+    <i hidden aria-hidden="true" class="wm">Creado por SANTIGRAPHPE · SGDGV-HHP-2026</i>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <Header ajustes={ajustes} categorias={categorias} actual={actual} />
+    <main id="contenido"><slot /></main>
+    <Footer ajustes={ajustes} categorias={categorias} />
+    <CartUI envios={ajustes.envios.map((e) => e.titulo)} nota={ajustes.notaCarrito ?? ''} />
+    {patroclo.activo && <Patroclo datos={frasesPatroclo} />}
+    <script type="application/json" id="hh-config" set:html={seguro(config)} />
+    {productosJson && <script type="application/json" id="hh-productos" set:html={seguro(productosJson)} />}
+    <script>
+      import '../scripts/carrito';
+      import '../scripts/patroclo';
+    </script>
+  </body>
+</html>

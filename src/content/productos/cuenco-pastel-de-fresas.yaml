@@ -1,0 +1,11 @@
+nombre: Cuenco ‘Pastel de fresas’
+categoria: bebederos
+orden: 36
+imagen: /src/assets/img/productos/bebederos-18.webp
+descripcion: 'Un cuenco que parece pastel de fresas: postre para los ojos, plato para su comida.'
+presentaciones:
+- medida: ''
+  precio: 19.0
+detalle: 'Material: cerámica'
+agotado: false
+destacado: false

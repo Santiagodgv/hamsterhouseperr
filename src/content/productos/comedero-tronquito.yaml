@@ -1,0 +1,11 @@
+nombre: Comedero Tronquito
+categoria: bebederos
+orden: 39
+imagen: /src/assets/img/productos/bebederos-21.webp
+descripcion: 'Comedero de madera con aspecto de tronquito: naturaleza en su rincón.'
+presentaciones:
+- medida: ''
+  precio: 8.0
+detalle: 'Material: madera'
+agotado: true
+destacado: false

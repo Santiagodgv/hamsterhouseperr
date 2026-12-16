@@ -1,0 +1,11 @@
+nombre: Camita osito
+categoria: casitas
+orden: 115
+imagen: /src/assets/img/productos/casitas-11.webp
+descripcion: 'Camita con forma de osito: para dormir abrazado a la ternura.'
+presentaciones:
+- medida: ''
+  precio: 20.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

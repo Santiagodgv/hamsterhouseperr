@@ -1,0 +1,49 @@
+seoTitulo: Hamster House Perú | Casitas, ruedas, alimento y accesorios para hámster
+seoDescripcion: 'Tienda de productos para hámster, jerbo, rata, ratón y erizo: casitas, ruedas, alimento, sustratos y hábitats. Arma tu pedido y envíalo por WhatsApp.'
+heroTitulo: Todo para tu hámster y roedores
+heroTexto: Casitas, ruedas, alimento, sustratos y hábitats para hámster, jerbo, rata, ratón y erizo. Elige, arma tu pedido y envíalo por WhatsApp.
+heroImagen: /src/assets/img/sitio/banner.webp
+botonPrincipal: Ver productos
+botonSecundario: Escribir por WhatsApp
+categoriasTitulo: Elige por categoría
+destacadosTitulo: Productos destacados
+pasosTitulo: Así de fácil es pedir
+pasos:
+- emoji: 🔎
+  titulo: Elige
+  texto: Entra a una categoría y mira las fotos, precios y presentaciones.
+- emoji: 🛒
+  titulo: Arma tu pedido
+  texto: Agrega tus productos al carrito. Puedes combinar varias categorías.
+- emoji: 💬
+  titulo: Envíalo por WhatsApp
+  texto: Tu pedido llega escrito y listo a nuestro WhatsApp.
+- emoji: 🚚
+  titulo: Coordinamos pago y entrega
+  texto: Pago 50% por adelantado y 50% al entregar (salvo apps).
+razonesTitulo: Por qué elegir Hamster House
+razones:
+- emoji: 🐹
+  titulo: Especialistas en roedores
+  texto: Hámster, jerbo, rata, ratón y erizo; también algunos productos para conejo y cuy.
+- emoji: 📦
+  titulo: Más de 200 productos
+  texto: Alimento, casitas, ruedas, sustratos, juguetes y hábitats en un solo lugar.
+- emoji: 💬
+  titulo: Pedido simple
+  texto: 'Sin cuentas ni formularios largos: tu pedido llega por WhatsApp.'
+- emoji: 🚚
+  titulo: Envíos a todo el país
+  texto: Delivery en Lima y envíos con Shalom y Olva a provincias.
+preguntasTitulo: Preguntas frecuentes
+preguntas:
+- pregunta: ¿Cómo hago un pedido?
+  respuesta: Agrega los productos a tu carrito y pulsa “Enviar pedido por WhatsApp”. Te responderemos para coordinar pago y entrega.
+- pregunta: ¿Cómo se paga?
+  respuesta: Pago 50% por adelantado y 50% al entregar (salvo apps). Los detalles están en la página de contacto.
+- pregunta: ¿Hacen envíos a provincias?
+  respuesta: Sí, enviamos con Shalom y Olva. También hacemos delivery en Lima y coordinamos entregas en estaciones del Metropolitano.
+- pregunta: ¿Para qué animales tienen productos?
+  respuesta: Principalmente para hámster, jerbo, rata, ratón y erizo; también tenemos alimento para conejo y cuy.
+ctaTitulo: ¿Tienes dudas sobre qué elegir?
+ctaTexto: Escríbenos por WhatsApp y te ayudamos a armar el pedido ideal para tu mascota.

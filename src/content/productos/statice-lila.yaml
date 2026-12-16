@@ -1,0 +1,11 @@
+nombre: Statice lila
+categoria: flores
+orden: 87
+imagen: /src/assets/img/productos/flores-12.webp
+descripcion: 'Statice lila: un toque violeta que alegra cualquier rincón.'
+presentaciones:
+- medida: mediano
+  precio: 4.5
+detalle: Grande S/ 7 · Agotado
+agotado: true
+destacado: false

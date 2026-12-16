@@ -1,0 +1,11 @@
+nombre: Bebedero con cuenco
+categoria: bebederos
+orden: 21
+imagen: /src/assets/img/productos/bebederos-03.webp
+descripcion: 'Bebedero con cuenco integrado: dos funciones en un diseño compacto, en varios colores.'
+presentaciones:
+- medida: ''
+  precio: 25.0
+detalle: 'Capacidad: 80 ml. Varios colores'
+agotado: false
+destacado: false

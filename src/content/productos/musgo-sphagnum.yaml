@@ -1,0 +1,14 @@
+nombre: Musgo sphagnum
+categoria: sustratos
+orden: 70
+imagen: /src/assets/img/productos/sustratos-07.webp
+descripcion: 'Musgo sphagnum: un manto verde y suave para decorar rincones.'
+presentaciones:
+- medida: 25 g
+  precio: 13.0
+- medida: 50 g
+  precio: 18.0
+- medida: 100 g
+  precio: 30.0
+agotado: false
+destacado: false

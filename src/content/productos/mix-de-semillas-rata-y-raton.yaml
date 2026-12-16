@@ -1,0 +1,14 @@
+nombre: Mix de semillas · Rata y ratón
+categoria: alimento
+orden: 2
+imagen: /src/assets/img/productos/alimento-02.webp
+descripcion: 'Mezcla variada para ratas y ratones: crujiente, colorida y perfecta para esconder tesoros.'
+presentaciones:
+- medida: 250 g
+  precio: 10.0
+- medida: 500 g
+  precio: 15.0
+- medida: 1 kg
+  precio: 25.0
+agotado: false
+destacado: false

@@ -1,0 +1,11 @@
+nombre: Set mordedores “B”
+categoria: juguetes
+orden: 156
+imagen: /src/assets/img/productos/juguetes-01.webp
+descripcion: 'Set con papaya deshidratada, pelotas y piñas: un cofre de juegos para roer.'
+presentaciones:
+- medida: ''
+  precio: 30.0
+detalle: Papaya deshidratada, pelotas, piñas y más
+agotado: true
+destacado: false

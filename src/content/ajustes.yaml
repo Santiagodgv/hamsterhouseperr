@@ -1,0 +1,29 @@
+nombre: Hamster House Perú
+eslogan: Todo para tu hámster, jerbo, rata, ratón y erizo
+whatsapp: '51906900486'
+whatsappVisible: 906 900 486
+instagram: https://www.instagram.com/hamsterhouseperu/
+tiktok: https://www.tiktok.com/@hamster.house.per
+logo: /src/assets/img/sitio/logo.webp
+mensajePedido: 'Hola Hamster House 🐹, quiero hacer este pedido:'
+notaCarrito: Sin envío. Los precios están sujetos a stock.
+fotosReferenciales: 'Fotos referenciales: pueden variar en modelo o color.'
+enviosTitulo: Envíos y entregas
+enviosIntro: Pago 50% por adelantado y 50% al entregar (salvo apps).
+envios:
+- titulo: Delivery (Apachikuy Express)
+  texto: Gran parte de Lima, con garantía ante pérdidas, daños y robos. Desde S/ 10; zonas alejadas o paquete grande S/ 12 – S/ 15.
+- titulo: InDrive / Uber
+  texto: Todo Lima. Pago 100% por adelantado (excepto el envío). Bajo responsabilidad del cliente.
+- titulo: Shalom / Olva
+  texto: 50% para enviar y 50% para enviar la clave de recojo. Embalaje de S/ 1 a S/ 10; el costo varía según tamaño, peso y distancia.
+- titulo: Estación del Metropolitano
+  texto: Desde Chimpu Ocllo hasta Naranjal, S/ 7. Coordinar con anticipación. No se entrega en estación de tren.
+- titulo: Recojo gratis
+  texto: Estación Belaúnde del Metropolitano (Belaúnde con Universitaria). Coordinar fecha y horario.
+terminosTitulo: Términos
+terminos:
+- titulo: Sin cancelaciones
+  texto: Una vez realizado el pago no hay cancelaciones y el adelanto no es reembolsable.
+- titulo: Abandono de pedido
+  texto: Si no puedes pagar el resto, tienes 90 días. Pasado ese tiempo el pedido se elimina, sin reembolso del adelanto.

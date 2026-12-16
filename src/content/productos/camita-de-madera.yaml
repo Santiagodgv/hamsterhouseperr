@@ -1,0 +1,11 @@
+nombre: Camita de madera
+categoria: juguetes
+orden: 178
+imagen: /src/assets/img/productos/juguetes-23.webp
+descripcion: 'Camita de madera: pequeña, natural y acogedora.'
+presentaciones:
+- medida: ''
+  precio: 10.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: true

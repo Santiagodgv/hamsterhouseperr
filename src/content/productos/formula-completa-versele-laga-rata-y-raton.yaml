@@ -1,0 +1,16 @@
+nombre: Fórmula completa Versele-Laga · Rata y ratón
+categoria: alimento
+orden: 4
+imagen: /src/assets/img/productos/alimento-04.webp
+descripcion: 'Fórmula completa para ratas y ratones: un menú equilibrado, sin tener que combinar nada.'
+presentaciones:
+- medida: 250 g
+  precio: 20.0
+- medida: 500 g
+  precio: 38.0
+- medida: 1 kg
+  precio: 70.0
+- medida: 2 kg
+  precio: 115.0
+agotado: false
+destacado: false

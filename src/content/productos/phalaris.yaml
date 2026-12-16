@@ -1,0 +1,12 @@
+nombre: Phalaris
+categoria: flores
+orden: 92
+imagen: /src/assets/img/productos/flores-17.webp
+descripcion: 'Phalaris: espigas ovaladas y ligeras que se mecen.'
+presentaciones:
+- medida: mediano
+  precio: 4.0
+- medida: Grande
+  precio: 7.0
+agotado: false
+destacado: false

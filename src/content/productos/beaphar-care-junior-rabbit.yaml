@@ -1,0 +1,12 @@
+nombre: Beaphar Care+ · Junior Rabbit
+categoria: alimento
+orden: 9
+imagen: /src/assets/img/productos/alimento-09.webp
+descripcion: 'Care+ para conejitos en crecimiento: un buen comienzo en bolsas de 250 g o 1.5 kg.'
+presentaciones:
+- medida: 250 g
+  precio: 35.0
+- medida: 1.5 kg
+  precio: 75.0
+agotado: false
+destacado: false

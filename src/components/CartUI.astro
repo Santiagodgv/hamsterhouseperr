@@ -1,0 +1,26 @@
+---
+const { envios, nota } = Astro.props as { envios: string[]; nota: string };
+---
+<button id="bar" type="button" aria-label="Ver pedido"><span id="bc">🛒 0</span><span>Ver pedido</span></button>
+<div id="ov"></div>
+<aside id="ps" role="dialog" aria-modal="true" aria-label="Producto"></aside>
+<aside id="dr" role="dialog" aria-modal="true" aria-label="Tu pedido">
+  <div class="dh"><h2>Tu pedido 🐹</h2><button class="x" id="cl" type="button" aria-label="Cerrar">✕</button></div>
+  <div class="db">
+    <div id="items"></div>
+    <div class="f">
+      <input id="nm" placeholder="Tu nombre" autocomplete="name" aria-label="Tu nombre" />
+      <select id="en" aria-label="Forma de entrega">
+        <option value="">¿Cómo quieres recibirlo? (opcional)</option>
+        {envios.map((e) => <option>{e}</option>)}
+      </select>
+      <textarea id="nt" rows="2" placeholder="Notas: colores, mascota, distrito… (opcional)" aria-label="Notas"></textarea>
+    </div>
+  </div>
+  <div class="df">
+    <div class="tot"><span>Total</span><span id="tt">S/ 0</span></div>
+    <small>{nota}</small>
+    <button class="send" id="sd" type="button">Enviar pedido por WhatsApp</button>
+  </div>
+</aside>
+<div id="toast" role="status" aria-live="polite"></div>

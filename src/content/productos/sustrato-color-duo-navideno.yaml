@@ -1,0 +1,14 @@
+nombre: Sustrato color dúo navideño
+categoria: navidad
+orden: 206
+imagen: /src/assets/img/productos/navidad-03.webp
+descripcion: 'Dúo navideño: rojo y verde mezclados en un solo sustrato.'
+presentaciones:
+- medida: 250 g
+  precio: 25.0
+- medida: 500 g
+  precio: 40.0
+- medida: 1 kg
+  precio: 75.0
+agotado: false
+destacado: false

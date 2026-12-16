@@ -1,0 +1,11 @@
+nombre: Chips de Coco XL
+categoria: sustratos
+orden: 74
+imagen: /src/assets/img/productos/sustratos-11.webp
+descripcion: 'Chips de coco XL, secos y sin turba: gran textura para cavar.'
+presentaciones:
+- medida: 50 g
+  precio: 12.0
+detalle: 100 g S/ 22. Chips de coco premium en tamaño extra grande; secos y libres de turba
+agotado: false
+destacado: true

@@ -1,0 +1,11 @@
+nombre: Arenero rectangular con tapa de madera
+categoria: bano
+orden: 55
+imagen: /src/assets/img/productos/bano-15.webp
+descripcion: 'Arenero rectangular con tapa de madera: líneas limpias y mucho estilo, en tamaños S y M.'
+presentaciones:
+- medida: S
+  precio: 35.0
+detalle: 'S: 18.5 × 12.5 × 8.5 cm · M: S/ 50 · 20 × 15.5 × 10 cm. No incluye escalera'
+agotado: false
+destacado: false

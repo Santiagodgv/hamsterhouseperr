@@ -1,0 +1,11 @@
+nombre: Pelotas naturales
+categoria: juguetes
+orden: 186
+imagen: /src/assets/img/productos/juguetes-31.webp
+descripcion: 'Pelotitas naturales: para rodar, empujar y morder.'
+presentaciones:
+- medida: 1 unidad
+  precio: 5.0
+detalle: 2 unidades S/ 9 · Agotado
+agotado: true
+destacado: false

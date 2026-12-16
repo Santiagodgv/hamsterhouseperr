@@ -1,0 +1,11 @@
+nombre: Arenero Quesito transparente
+categoria: bano
+orden: 44
+imagen: /src/assets/img/productos/bano-04.webp
+descripcion: 'Arenero con forma de quesito y paredes transparentes: no te pierdes ni un revolcón.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: Ideal para ducha / caja de forrajeo
+agotado: false
+destacado: false

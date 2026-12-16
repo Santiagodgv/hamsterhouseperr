@@ -1,0 +1,11 @@
+nombre: Bebedero con filtro
+categoria: bebederos
+orden: 19
+imagen: /src/assets/img/productos/bebederos-01.webp
+descripcion: 'Bebedero de 80 ml con filtro: agua fresca y limpia a un sorbo.'
+presentaciones:
+- medida: ''
+  precio: 15.0
+detalle: 'Capacidad: 80 ml'
+agotado: false
+destacado: false

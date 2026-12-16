@@ -1,0 +1,11 @@
+nombre: Refugio dos niveles
+categoria: casitas
+orden: 126
+imagen: /src/assets/img/productos/casitas-22.webp
+descripcion: 'Refugio de dos niveles: abajo a dormir, arriba a vigilar.'
+presentaciones:
+- medida: ''
+  precio: 25.0
+detalle: Para rata, cuyo y otros pequeños roedores · Sin stock
+agotado: true
+destacado: false

@@ -1,0 +1,12 @@
+nombre: Achillea
+categoria: flores
+orden: 94
+imagen: /src/assets/img/productos/flores-19.webp
+descripcion: 'Achillea: pequeños racimos planos que parecen mini sombrillas.'
+presentaciones:
+- medida: mediano
+  precio: 5.0
+- medida: Grande
+  precio: 8.0
+agotado: false
+destacado: true

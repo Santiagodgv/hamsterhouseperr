@@ -1,0 +1,11 @@
+nombre: Chozita de hierba natural
+categoria: casitas
+orden: 111
+imagen: /src/assets/img/productos/casitas-07.webp
+descripcion: 'Chozita tejida de hierba natural: parece de una aldea en miniatura.'
+presentaciones:
+- medida: ''
+  precio: 30.0
+detalle: Hámster, jerbo, rata y ratón
+agotado: false
+destacado: false

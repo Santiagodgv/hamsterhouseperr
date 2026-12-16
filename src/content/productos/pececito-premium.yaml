@@ -1,0 +1,11 @@
+nombre: Pececito Premium
+categoria: alimento
+orden: 18
+imagen: /src/assets/img/productos/alimento-18.webp
+descripcion: 'El pececito se pone elegante: manzana y plátano bañados en sésamo.'
+presentaciones:
+- medida: 1 unid.
+  precio: 1.5
+detalle: Galleta de manzana y plátano bañada en sésamo. 3 o más a S/ 1.00 cada una
+agotado: false
+destacado: false

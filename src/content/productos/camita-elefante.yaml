@@ -1,0 +1,11 @@
+nombre: Camita Elefante
+categoria: casitas
+orden: 140
+imagen: /src/assets/img/productos/casitas-36.webp
+descripcion: 'Camita elefante: orejas grandes para sueños enormes.'
+presentaciones:
+- medida: ''
+  precio: 30.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

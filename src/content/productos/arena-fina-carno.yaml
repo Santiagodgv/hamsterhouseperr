@@ -1,0 +1,11 @@
+nombre: Arena fina Carno
+categoria: bano
+orden: 43
+imagen: /src/assets/img/productos/bano-03.webp
+descripcion: 'Arena fina Carno para ducha: textura sedosa para un baño impecable.'
+presentaciones:
+- medida: 1 kg
+  precio: 23.0
+detalle: 2 kg S/ 40 · 3 kg S/ 54. Ideal para ducha
+agotado: false
+destacado: true

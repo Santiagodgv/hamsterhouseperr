@@ -1,0 +1,11 @@
+nombre: Puente
+categoria: juguetes
+orden: 175
+imagen: /src/assets/img/productos/juguetes-20.webp
+descripcion: Puente clásico para cruzar de un lado a otro del hábitat.
+presentaciones:
+- medida: ''
+  precio: 20.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

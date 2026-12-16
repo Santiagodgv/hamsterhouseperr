@@ -1,0 +1,16 @@
+nombre: Tenebrios de criadero
+categoria: alimento
+orden: 8
+imagen: /src/assets/img/productos/alimento-08.webp
+descripcion: 'Snacks de tenebrio de criadero: el premio crocante y proteico que siempre piden.'
+presentaciones:
+- medida: 10 g
+  precio: 15.0
+- medida: 20 g
+  precio: 25.0
+- medida: 50 g
+  precio: 50.0
+- medida: 100 g
+  precio: 85.0
+agotado: false
+destacado: false

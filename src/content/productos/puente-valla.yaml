@@ -1,0 +1,11 @@
+nombre: Puente / valla
+categoria: plataformas
+orden: 153
+imagen: /src/assets/img/productos/plataformas-12.webp
+descripcion: 'Puente o valla de madera: sirve de pasarela o de cerca decorativa.'
+presentaciones:
+- medida: ''
+  precio: 20.0
+detalle: Madera, 62 cm
+agotado: true
+destacado: false

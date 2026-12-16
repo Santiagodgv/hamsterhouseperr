@@ -1,0 +1,11 @@
+nombre: Casita Gatito cerámica
+categoria: casitas
+orden: 122
+imagen: /src/assets/img/productos/casitas-18.webp
+descripcion: 'Casita de cerámica con carita de gatito: tierna y fresquita.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: Cerámica · Hámster y rata
+agotado: false
+destacado: false

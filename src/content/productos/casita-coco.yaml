@@ -1,0 +1,11 @@
+nombre: Casita Coco
+categoria: casitas
+orden: 130
+imagen: /src/assets/img/productos/casitas-26.webp
+descripcion: 'Casita Coco: inspirada en el coco, con aire tropical.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

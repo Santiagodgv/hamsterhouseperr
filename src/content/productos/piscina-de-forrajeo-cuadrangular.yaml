@@ -1,0 +1,11 @@
+nombre: Piscina de forrajeo cuadrangular
+categoria: bano
+orden: 56
+imagen: /src/assets/img/productos/bano-16.webp
+descripcion: 'Mini piscina cuadrada para esconder semillas y escarbar: ¡a bucear en arena!'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: '17 × 17 cm. Usos: escarbadero / caja de forrajeo / arenero'
+agotado: false
+destacado: false

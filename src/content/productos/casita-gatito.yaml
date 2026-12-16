@@ -1,0 +1,11 @@
+nombre: Casita Gatito
+categoria: casitas
+orden: 129
+imagen: /src/assets/img/productos/casitas-25.webp
+descripcion: 'Casita con forma de gatito: orejitas y mucho encanto.'
+presentaciones:
+- medida: ''
+  precio: 40.0
+detalle: Hámster, jerbo y ratón · Sin stock
+agotado: true
+destacado: false

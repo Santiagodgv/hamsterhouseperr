@@ -1,0 +1,11 @@
+nombre: Túnel subterráneo “B”
+categoria: juguetes
+orden: 187
+imagen: /src/assets/img/productos/juguetes-32.webp
+descripcion: 'Túnel para enterrar en el sustrato: pasadizos secretos bajo tierra.'
+presentaciones:
+- medida: ''
+  precio: 25.0
+detalle: Agotado · Ideal para sumergir en el sustrato
+agotado: true
+destacado: false

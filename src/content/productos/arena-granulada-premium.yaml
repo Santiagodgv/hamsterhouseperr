@@ -1,0 +1,11 @@
+nombre: Arena granulada premium
+categoria: bano
+orden: 42
+imagen: /src/assets/img/productos/bano-02.webp
+descripcion: 'Arena granulada sanitaria: ideal para el rincón del baño.'
+presentaciones:
+- medida: 1 kg
+  precio: 17.0
+detalle: 2 kg S/ 31 · 3 kg S/ 39. Sanitaria
+agotado: false
+destacado: false

@@ -1,0 +1,12 @@
+nombre: Trigo
+categoria: flores
+orden: 80
+imagen: /src/assets/img/productos/flores-05.webp
+descripcion: Espigas de trigo con tono cálido de campo.
+presentaciones:
+- medida: mediano
+  precio: 4.0
+- medida: Grande
+  precio: 6.5
+agotado: false
+destacado: false

@@ -1,0 +1,11 @@
+nombre: Plataforma L con escalera “A”
+categoria: plataformas
+orden: 142
+imagen: /src/assets/img/productos/plataformas-01.webp
+descripcion: 'Plataforma en L con escalera: sube, mira y baja con estilo.'
+presentaciones:
+- medida: ''
+  precio: 33.0
+detalle: 25.5 x 15 x 13 cm
+agotado: true
+destacado: false

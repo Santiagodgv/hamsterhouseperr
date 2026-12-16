@@ -1,0 +1,12 @@
+nombre: Cártamo
+categoria: flores
+orden: 96
+imagen: /src/assets/img/productos/flores-21.webp
+descripcion: 'Cártamo: flores secas de tono naranja dorado.'
+presentaciones:
+- medida: mediano
+  precio: 5.0
+- medida: Grande
+  precio: 8.0
+agotado: true
+destacado: false

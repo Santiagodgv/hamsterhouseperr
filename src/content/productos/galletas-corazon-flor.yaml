@@ -1,0 +1,11 @@
+nombre: Galletas corazón / flor
+categoria: alimento
+orden: 15
+imagen: /src/assets/img/productos/alimento-15.webp
+descripcion: Galletitas con forma de corazón y flor, de avena y semillas, en varios sabores.
+presentaciones:
+- medida: 10 unid.
+  precio: 9.0
+detalle: Avena y semillas, varios sabores
+agotado: false
+destacado: false

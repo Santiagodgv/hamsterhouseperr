@@ -1,0 +1,11 @@
+nombre: Laberinto de madera
+categoria: juguetes
+orden: 173
+imagen: /src/assets/img/productos/juguetes-18.webp
+descripcion: 'Laberinto de madera: un reto para explorar.'
+presentaciones:
+- medida: ''
+  precio: 12.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

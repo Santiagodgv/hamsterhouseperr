@@ -1,0 +1,11 @@
+nombre: Sustrato trío navideño
+categoria: navidad
+orden: 207
+imagen: /src/assets/img/productos/navidad-04.webp
+descripcion: 'Trío navideño: tres colores en bolsas separadas.'
+presentaciones:
+- medida: 250 g
+  precio: 23.0
+detalle: 500 g S/ 37.50 · 1 kg S/ 70. Bolsas separadas +S/ 1
+agotado: false
+destacado: false

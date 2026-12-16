@@ -1,0 +1,11 @@
+nombre: Chozita de hierba natural B
+categoria: casitas
+orden: 125
+imagen: /src/assets/img/productos/casitas-21.webp
+descripcion: 'Otra versión de chozita de hierba natural: tejida y acogedora.'
+presentaciones:
+- medida: ''
+  precio: 30.0
+detalle: Hámster, jerbo, rata y ratón
+agotado: false
+destacado: false

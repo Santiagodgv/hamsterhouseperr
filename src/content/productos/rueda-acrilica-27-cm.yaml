@@ -1,0 +1,11 @@
+nombre: Rueda acrílica 27 cm
+categoria: ruedas
+orden: 61
+imagen: /src/assets/img/productos/ruedas-04.webp
+descripcion: 'Rueda acrílica transparente: ves cada carrera sin perder detalle.'
+presentaciones:
+- medida: ''
+  precio: 70.0
+detalle: Sirios, jerbos, ratas y erizos pequeños
+agotado: false
+destacado: false

@@ -1,0 +1,12 @@
+nombre: Tupper jaula 77.5 x 47.4 x 34.5 cm
+categoria: habitats
+orden: 200
+imagen: /src/assets/img/productos/habitats-03.webp
+descripcion: 'Tupper jaula con malla galvanizada: ventilación y mucha visibilidad.'
+presentaciones:
+- medida: ''
+  precio: 135.0
+- medida: Con malla elevada
+  precio: 140.0
+agotado: false
+destacado: false

@@ -1,0 +1,11 @@
+nombre: Portabebedero magnético
+categoria: bebederos
+orden: 24
+imagen: /src/assets/img/productos/bebederos-06.webp
+descripcion: Se sujeta con imán para mantener el bebedero firme y el hábitat ordenado.
+presentaciones:
+- medida: ''
+  precio: 30.0
+detalle: No incluye bebedero
+agotado: true
+destacado: false

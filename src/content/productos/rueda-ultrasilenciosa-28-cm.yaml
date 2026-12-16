@@ -1,0 +1,11 @@
+nombre: Rueda ultrasilenciosa 28 cm
+categoria: ruedas
+orden: 62
+imagen: /src/assets/img/productos/ruedas-05.webp
+descripcion: 'Nuestra rueda más silenciosa, de 28 cm: carreras nocturnas casi sin que lo notes.'
+presentaciones:
+- medida: ''
+  precio: 195.0
+detalle: Sirios, jerbos, ratas y erizos
+agotado: false
+destacado: false

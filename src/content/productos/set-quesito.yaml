@@ -1,0 +1,11 @@
+nombre: Set Quesito
+categoria: bebederos
+orden: 40
+imagen: /src/assets/img/productos/bebederos-22.webp
+descripcion: 'Set de cerámica a tema de quesito: bebedero, casita y comedero a juego.'
+presentaciones:
+- medida: ''
+  precio: 60.0
+detalle: Elaborado en cerámica. Incluye bebedero, casita y comedero. Apto para hámsters y ratones
+agotado: true
+destacado: false

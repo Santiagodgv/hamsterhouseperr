@@ -1,0 +1,11 @@
+nombre: Peluche
+categoria: juguetes
+orden: 190
+imagen: /src/assets/img/productos/juguetes-35.webp
+descripcion: Peluche suave para acurrucarse, para cobayas, erizos y gatos.
+presentaciones:
+- medida: ''
+  precio: 8.0
+detalle: Cobaya, erizo y gato
+agotado: false
+destacado: false

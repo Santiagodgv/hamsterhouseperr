@@ -1,0 +1,11 @@
+nombre: Pez con catnip
+categoria: juguetes
+orden: 189
+imagen: /src/assets/img/productos/juguetes-34.webp
+descripcion: 'Pez con catnip: aroma que encanta a gatos, hurones y erizos.'
+presentaciones:
+- medida: ''
+  precio: 10.0
+detalle: Gato, hurón y erizo
+agotado: false
+destacado: false

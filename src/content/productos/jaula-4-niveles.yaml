@@ -1,0 +1,11 @@
+nombre: Jaula 4 niveles
+categoria: habitats
+orden: 203
+imagen: /src/assets/img/productos/habitats-06.webp
+descripcion: 'Jaula de 4 niveles: un edificio completo para roedores grandes.'
+presentaciones:
+- medida: ''
+  precio: 700.0
+detalle: 100 x 100 x 65 cm · Apta para ratas grandes, conejos, chinchillas, hurones y petauro de azúcar
+agotado: false
+destacado: false

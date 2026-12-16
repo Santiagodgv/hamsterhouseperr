@@ -1,0 +1,16 @@
+nombre: Ramas de mijo dorado
+categoria: flores
+orden: 103
+imagen: /src/assets/img/productos/flores-28.webp
+descripcion: 'Ramas de mijo dorado: un banquete en espiga, desde tamaño pequeño hasta gigante.'
+presentaciones:
+- medida: pequeño (10–19 g)
+  precio: 3.5
+- medida: Mediano (20–27 g)
+  precio: 5.0
+- medida: Grande (28–40 g)
+  precio: 6.0
+- medida: Gigante (40+ g)
+  precio: 9.0
+agotado: false
+destacado: false

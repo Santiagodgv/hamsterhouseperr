@@ -1,0 +1,16 @@
+nombre: Brit Animals super premium
+categoria: alimento
+orden: 7
+imagen: /src/assets/img/productos/alimento-07.webp
+descripcion: 'Alimento super premium en formatos pequeños: ideal para probar sin compromiso.'
+presentaciones:
+- medida: 25 g
+  precio: 5.5
+- medida: 50 g
+  precio: 9.0
+- medida: 100 g
+  precio: 14.0
+- medida: 300 g
+  precio: 35.0
+agotado: true
+destacado: false

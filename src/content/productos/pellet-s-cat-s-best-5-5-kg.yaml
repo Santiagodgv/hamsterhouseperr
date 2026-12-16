@@ -1,0 +1,11 @@
+nombre: Pellet's Cat's Best 5.5 kg
+categoria: sustratos
+orden: 73
+imagen: /src/assets/img/productos/sustratos-10.webp
+descripcion: 'Pellets absorbentes que neutralizan olores: base limpia y discreta.'
+presentaciones:
+- medida: ''
+  precio: 75.0
+detalle: Absorbente y neutralizador de olores
+agotado: false
+destacado: false

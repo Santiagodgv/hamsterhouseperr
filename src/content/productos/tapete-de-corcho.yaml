@@ -1,0 +1,11 @@
+nombre: Tapete de corcho
+categoria: bebederos
+orden: 25
+imagen: /src/assets/img/productos/bebederos-07.webp
+descripcion: Tapete de corcho de aspecto natural que absorbe las gotitas del bebedero.
+presentaciones:
+- medida: ''
+  precio: 5.0
+detalle: Absorbe las gotas que llegan a caer del bebedero
+agotado: false
+destacado: false

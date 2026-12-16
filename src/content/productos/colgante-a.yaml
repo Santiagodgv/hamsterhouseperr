@@ -1,0 +1,11 @@
+nombre: Colgante “A”
+categoria: juguetes
+orden: 166
+imagen: /src/assets/img/productos/juguetes-11.webp
+descripcion: 'Colgante A: un juguete para balancear a la altura de sus bigotes.'
+presentaciones:
+- medida: ''
+  precio: 10.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

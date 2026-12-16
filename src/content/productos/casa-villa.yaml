@@ -1,0 +1,11 @@
+nombre: Casa Villa
+categoria: casitas
+orden: 136
+imagen: /src/assets/img/productos/casitas-32.webp
+descripcion: 'Casa Villa: diseño de villa para un hogar con estilo.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: Hámster, jerbo y ratón
+agotado: false
+destacado: false

@@ -1,0 +1,11 @@
+nombre: Arenero Gigante
+categoria: bano
+orden: 57
+imagen: /src/assets/img/productos/bano-17.webp
+descripcion: 'El arenero XL: espacio de sobra para revolcarse, incluso para ratas y erizos.'
+presentaciones:
+- medida: ''
+  precio: 35.0
+detalle: 26 × 19 × 19 cm. Para rata, erizo, jerbo, hámster y ratón
+agotado: false
+destacado: false

@@ -1,0 +1,12 @@
+nombre: Festuca
+categoria: flores
+orden: 85
+imagen: /src/assets/img/productos/flores-10.webp
+descripcion: 'Festuca: plumitas finas y alargadas con movimiento.'
+presentaciones:
+- medida: mediano
+  precio: 4.0
+- medida: Grande
+  precio: 6.5
+agotado: false
+destacado: false

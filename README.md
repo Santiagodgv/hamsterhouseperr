@@ -59,3 +59,4 @@ Entrar a `https://TU-WEB/keystatic`, iniciar sesión y:
 
 ## Qué se eliminó de la versión anterior
 Google Sheets, Apps Script, el Excel, `data/*.js` de respaldo, `config.js`, la lectura/sincronización por red, el catálogo en una sola página con pestañas y la barra inferior de envíos (ahora van en *Contacto*).
+ 

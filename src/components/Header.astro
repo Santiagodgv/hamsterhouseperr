@@ -3,10 +3,6 @@ import { Image } from 'astro:assets';
 import { foto, type Categoria } from '../lib/contenido';
 const { ajustes, categorias, actual = '' } = Astro.props as { ajustes: any; categorias: Categoria[]; actual?: string };
 const logo = foto(ajustes.logo);
-const redes = [
-  ['Instagram', ajustes.instagram, 'M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm5 5.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.2-2.3a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8z'],
-  ['TikTok', ajustes.tiktok, 'M16.6 3c.3 2.3 1.8 3.9 4 4.1v3.1a7.2 7.2 0 0 1-4-1.3v6.1a6 6 0 1 1-6-6c.3 0 .7 0 1 .1v3.2a2.9 2.9 0 1 0 2 2.7V3h3z'],
-].filter((r) => r[1]);
 ---
 <header class="hd">
   <div class="w hdi">
@@ -24,12 +20,5 @@ const redes = [
       </details>
       <a href="/contacto/" aria-current={actual === 'contacto' ? 'page' : undefined}>Contacto</a>
     </nav>
-    <div class="soc">
-      {redes.map(([n, href, d]) => (
-        <a href={href} target="_blank" rel="noopener" aria-label={`${n} de ${ajustes.nombre}`}>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={d} fill-rule="evenodd" /></svg>
-        </a>
-      ))}
-    </div>
   </div>
 </header>

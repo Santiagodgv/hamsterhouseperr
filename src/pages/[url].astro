@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import ProductCard from '../components/ProductCard.astro';
 import Faq from '../components/Faq.astro';
 import { Image } from 'astro:assets';
-import { contenido, dinero, textoWhats, precioDesde } from '../lib/contenido';
+import { contenido, dinero, precioDesde } from '../lib/contenido';
 import { productosParaCliente } from '../lib/cliente';
 
 export async function getStaticPaths() {
@@ -16,9 +16,7 @@ const { ajustes, categorias } = await contenido();
 const cat = categorias.find((c) => c.id === id)!;
 const otras = categorias.filter((c) => c.id !== cat.id);
 const productosJson = await productosParaCliente(cat.productos, categorias);
-const wa = textoWhats(ajustes.whatsapp, `Hola Hamster House 🐹, tengo una consulta sobre ${cat.nombre}.`);
 const origen = Astro.site!.href;
-const disponibles = cat.productos.filter((p) => !p.agotado).length;
 
 const jsonld = [
   {
@@ -64,13 +62,7 @@ const jsonld = [
       <h1>{cat.emoji} {cat.nombre}</h1>
       {cat.subtitulo && <p class="sub">{cat.subtitulo}</p>}
       {cat.intro.map((t) => <p class="intro">{t}</p>)}
-      <p class="meta">{cat.productos.length} productos · {disponibles} disponibles</p>
     </header>
-
-    <div class="chips" aria-label="Otras categorías">
-      <a class="chip on" href={cat.ruta} aria-current="page">{cat.emoji} {cat.nombre.split(' ')[0]}</a>
-      {otras.map((c) => <a class="chip" href={c.ruta}>{c.emoji} {c.nombre.split(' ')[0]}</a>)}
-    </div>
 
     <div class="grid">
       {cat.productos.map((p, i) => <ProductCard p={p} emoji={cat.emoji} prioridad={i < 4} />)}
@@ -78,12 +70,6 @@ const jsonld = [
     <p class="note">{ajustes.fotosReferenciales}</p>
 
     <Faq titulo={`Preguntas frecuentes sobre ${cat.nombre.toLowerCase()}`} items={cat.preguntas} />
-
-    <section class="sec ctab">
-      <h2>¿No encuentras lo que buscas?</h2>
-      <p>Escríbenos por WhatsApp y te ayudamos a elegir.</p>
-      <a class="btn wa" href={wa} target="_blank" rel="noopener">💬 Consultar por WhatsApp</a>
-    </section>
 
     <section class="sec">
       <h2>Otras categorías</h2>
